@@ -1,0 +1,69 @@
+{
+    "number": "W26NPR",
+    "clover_id": "XVGRJCAW26NPR",
+    "type": "pickup",
+    "status": "picked_up",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-05-17T20:34:57+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-05-17T20:40:11+00:00",
+            "note": "Preparing (auto)"
+        },
+        {
+            "status": "picked_up",
+            "time": "2026-05-17T21:09:19+00:00",
+            "note": "Picked up (auto)"
+        }
+    ],
+    "customer": {
+        "name": "Kunal Devi",
+        "phone": "14165230801",
+        "email": "kd28735@gmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Chocolate Cheesecake",
+            "quantity": 1,
+            "total": 399,
+            "modifiers": []
+        },
+        {
+            "name": "Original Garlic Fingers",
+            "quantity": 1,
+            "total": 1299,
+            "modifiers": [
+                {
+                    "group_id": "ZFKYR4XM77FQA",
+                    "group_name": "Garlic Fingers Size",
+                    "id": "B927021RDC5FA",
+                    "name": "Medium 12Inch",
+                    "price_cents": 0
+                }
+            ]
+        }
+    ],
+    "subtotal": "16.98",
+    "tax": "2.38",
+    "delivery_fee": "0.00",
+    "tip": "0.00",
+    "total": "19.36",
+    "payment": {
+        "status": "paid",
+        "last4": "5049",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=W26NPR",
+    "uber_delivery": null,
+    "placed_at": "2026-05-17T20:34:57+00:00",
+    "updated_at": "2026-05-17T21:09:19+00:00",
+    "estimated_time": "Picked up!",
+    "scheduled_for": "2026-05-17 20:01 (Halifax)"
+}

@@ -1,0 +1,111 @@
+{
+    "number": "4EWTZ6",
+    "clover_id": "GCFR3SQ4EWTZ6",
+    "type": "delivery",
+    "status": "delivered",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-06-07T22:54:59+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-06-07T22:55:03+00:00",
+            "note": "Uber Direct rider dispatched"
+        },
+        {
+            "status": "placed",
+            "time": "2026-06-07T22:55:10+00:00",
+            "note": "Uber webhook: Pending"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-06-07T23:02:04+00:00",
+            "note": "Uber webhook: Pickup"
+        },
+        {
+            "status": "out_for_delivery",
+            "time": "2026-06-07T23:10:05+00:00",
+            "note": "Uber webhook: Pickup complete"
+        },
+        {
+            "status": "delivered",
+            "time": "2026-06-07T23:22:52+00:00",
+            "note": "Uber webhook: Delivered"
+        }
+    ],
+    "customer": {
+        "name": "Daniel Arsenault",
+        "phone": "17824141097",
+        "email": "dparsenault7@gmail.com",
+        "address": "1065 Barrington Street, Unit 406",
+        "city": "Halifax",
+        "postal": "B3H 2P8"
+    },
+    "items": [
+        {
+            "name": "710ml Bottle Drink",
+            "quantity": 1,
+            "total": 399,
+            "modifiers": [
+                {
+                    "group_id": "R1T7TYSTGPQYP",
+                    "group_name": "710ml Bottle Drink",
+                    "id": "37QENCR594SSY",
+                    "name": "7 up 710ml",
+                    "price_cents": 0
+                }
+            ]
+        },
+        {
+            "name": "Any Medium 1 Topping Pizza",
+            "quantity": 1,
+            "total": 1399,
+            "modifiers": [
+                {
+                    "group_id": "AGZGCCRGYH4S4",
+                    "group_name": "Choice of Pizza Size",
+                    "id": "CW1PZ88WHMP6M",
+                    "name": "Medium",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "MYEGKE335BDAP",
+                    "group_name": "Choose Any 1 Topping For Pizza",
+                    "id": "JJEFHB7PGN8PC",
+                    "name": "Pepperoni",
+                    "price_cents": 0
+                }
+            ]
+        }
+    ],
+    "subtotal": "17.98",
+    "tax": "2.52",
+    "delivery_fee": "7.99",
+    "tip": "2.70",
+    "total": "31.19",
+    "payment": {
+        "status": "paid",
+        "last4": "0460",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=4EWTZ6",
+    "uber_delivery": {
+        "id": "del_OACt19Q3Q1-TvJwW9lUavg",
+        "status": "delivered",
+        "tracking_url": "https:\/\/delivery.uber.com\/ca\/orders\/3800add7-d437-435f-93bc-9c16f6551abe",
+        "pickup_eta": null,
+        "dropoff_eta": null,
+        "fee": 1139,
+        "courier": {
+            "name": "Sugam ..",
+            "phone": "+19027068605",
+            "vehicle": "car"
+        },
+        "time": "2026-06-07T22:55:03+00:00"
+    },
+    "placed_at": "2026-06-07T22:54:59+00:00",
+    "updated_at": "2026-06-07T23:22:52+00:00",
+    "estimated_time": "30-45 min"
+}

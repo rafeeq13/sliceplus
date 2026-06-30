@@ -1,0 +1,73 @@
+{
+    "number": "JRTQP4",
+    "clover_id": "83Y85ARJRTQP4",
+    "type": "pickup",
+    "status": "placed",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-03-28T14:43:49+00:00",
+            "note": "Order placed and paid"
+        }
+    ],
+    "customer": {
+        "name": "Mazen  Alwarith",
+        "phone": "1 (902) 880-7884",
+        "email": "alwarith.mazen@gmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Build Your Own Pizza",
+            "quantity": 2,
+            "total": 3398,
+            "modifiers": [
+                {
+                    "group_id": "0EER94D3M9FGY",
+                    "group_name": "Build Your Own Pizza Size",
+                    "id": "Y29R434RZTRVW",
+                    "name": "Xl (16 Inch)",
+                    "price_cents": 200
+                }
+            ]
+        },
+        {
+            "name": "Build Your Own Pizza",
+            "quantity": 2,
+            "total": 3648,
+            "modifiers": [
+                {
+                    "group_id": "0EER94D3M9FGY",
+                    "group_name": "Build Your Own Pizza Size",
+                    "id": "Y29R434RZTRVW",
+                    "name": "Xl (16 Inch)",
+                    "price_cents": 200
+                },
+                {
+                    "group_id": "1EYHKK1AXK55R",
+                    "group_name": "Choose Base Topping",
+                    "id": "3CW86HJ315FC0",
+                    "name": "Pepperoni",
+                    "price_cents": 125
+                }
+            ]
+        }
+    ],
+    "subtotal": "70.46",
+    "tax": "9.86",
+    "delivery_fee": "0.00",
+    "tip": "0.00",
+    "total": "80.32",
+    "payment": {
+        "status": "paid",
+        "last4": "7510",
+        "brand": "MC"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=JRTQP4",
+    "uber_delivery": null,
+    "placed_at": "2026-03-28T14:43:49+00:00",
+    "updated_at": "2026-03-28T14:43:49+00:00",
+    "estimated_time": "20-30 min"
+}

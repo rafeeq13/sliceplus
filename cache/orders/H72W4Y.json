@@ -1,0 +1,44 @@
+{
+    "number": "H72W4Y",
+    "clover_id": "NH6NNQBH72W4Y",
+    "type": "pickup",
+    "status": "placed",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-04-01T18:48:04+00:00",
+            "note": "Order placed and paid"
+        }
+    ],
+    "customer": {
+        "name": "Ahmed",
+        "phone": "9024882228",
+        "email": "ahmedalwarith@gmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Chocolate Cheesecake",
+            "quantity": 1,
+            "total": 399,
+            "modifiers": []
+        }
+    ],
+    "subtotal": "3.99",
+    "tax": "0.56",
+    "delivery_fee": "0.00",
+    "tip": "0.00",
+    "total": "4.55",
+    "payment": {
+        "status": "paid",
+        "last4": "1277",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=H72W4Y",
+    "uber_delivery": null,
+    "placed_at": "2026-04-01T18:48:04+00:00",
+    "updated_at": "2026-04-01T18:48:04+00:00",
+    "estimated_time": "20-30 min"
+}

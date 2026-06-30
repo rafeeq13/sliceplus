@@ -1,0 +1,58 @@
+{
+    "number": "8E31X6",
+    "clover_id": "AE6J06V8E31X6",
+    "type": "pickup",
+    "status": "picked_up",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-05-16T01:32:46+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "picked_up",
+            "time": "2026-05-16T02:07:48+00:00",
+            "note": "Picked up (auto)"
+        }
+    ],
+    "customer": {
+        "name": "Omar Shicheel",
+        "phone": "7828991712",
+        "email": "tasnimaislam.1998@gmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Canadian Classic Pizza",
+            "quantity": 1,
+            "total": 999,
+            "modifiers": [
+                {
+                    "group_id": "4FHTDEBSK0YJA",
+                    "group_name": "Choice of Size",
+                    "id": "JADXJEWZR48A0",
+                    "name": "Foot Long Pizza",
+                    "price_cents": 0
+                }
+            ]
+        }
+    ],
+    "subtotal": "9.99",
+    "tax": "1.40",
+    "delivery_fee": "0.00",
+    "tip": "0.00",
+    "total": "11.39",
+    "payment": {
+        "status": "paid",
+        "last4": "9010",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=8E31X6",
+    "uber_delivery": null,
+    "placed_at": "2026-05-16T01:32:46+00:00",
+    "updated_at": "2026-05-16T02:07:48+00:00",
+    "estimated_time": "Picked up!",
+    "scheduled_for": "2026-05-15 22:50 (Halifax)"
+}

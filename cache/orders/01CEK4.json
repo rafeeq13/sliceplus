@@ -1,0 +1,119 @@
+{
+    "number": "01CEK4",
+    "clover_id": "901P9CW01CEK4",
+    "type": "delivery",
+    "status": "delivered",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-05-16T19:24:55+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-05-16T19:38:48+00:00",
+            "note": "Preparing (auto)"
+        },
+        {
+            "status": "delivered",
+            "time": "2026-05-17T14:09:31+00:00",
+            "note": "Delivered (auto)"
+        }
+    ],
+    "customer": {
+        "name": "Syed Zain",
+        "phone": "9022296064",
+        "email": "syedzainbilgrami@gmail.com",
+        "address": "150 Suzie Lake Crescent",
+        "city": "Halifax",
+        "postal": "B3S1C7"
+    },
+    "items": [
+        {
+            "name": "Any 2XL Pizza + XL Garlic Fingers + 2L Pop",
+            "quantity": 1,
+            "total": 5599,
+            "modifiers": [
+                {
+                    "group_id": "V3NWGNNGPXT2G",
+                    "group_name": "Choice of First XL Pizza",
+                    "id": "GNQ3QMEAG74HM",
+                    "name": "Meat Lovers Pizza",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "54Q30K7R4T2N2",
+                    "group_name": "Choice of Second XL Pizza",
+                    "id": "HZK68PV5YTG1J",
+                    "name": "Chicken Tikka Pizza",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "45KAP15M0HZ4G",
+                    "group_name": "Choose 2L Drink",
+                    "id": "7JW4ZW3QSER36",
+                    "name": "7 UP",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "71S4CAJY6YN58",
+                    "group_name": "Choose XL Garlic Fingers",
+                    "id": "DJ4MCHC5JN30E",
+                    "name": "Original Garlic Fingers",
+                    "price_cents": 0
+                }
+            ]
+        },
+        {
+            "name": "Any 2XL Pizza + XL Garlic Fingers + 2L Pop",
+            "quantity": 1,
+            "total": 5599,
+            "modifiers": [
+                {
+                    "group_id": "V3NWGNNGPXT2G",
+                    "group_name": "Choice of First XL Pizza",
+                    "id": "GX57RCPF9V204",
+                    "name": "Pepperoni Pizza",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "54Q30K7R4T2N2",
+                    "group_name": "Choice of Second XL Pizza",
+                    "id": "904ABDZXEFHMW",
+                    "name": "Cheese Lovers Pizza",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "45KAP15M0HZ4G",
+                    "group_name": "Choose 2L Drink",
+                    "id": "7RXHXDF8P1GNA",
+                    "name": "Coca Cola Zero Sugar",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "71S4CAJY6YN58",
+                    "group_name": "Choose XL Garlic Fingers",
+                    "id": "DJ4MCHC5JN30E",
+                    "name": "Original Garlic Fingers",
+                    "price_cents": 0
+                }
+            ]
+        }
+    ],
+    "subtotal": "111.98",
+    "tax": "15.68",
+    "delivery_fee": "7.99",
+    "tip": "15.00",
+    "total": "150.65",
+    "payment": {
+        "status": "paid",
+        "last4": "4016",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=01CEK4",
+    "uber_delivery": null,
+    "placed_at": "2026-05-16T19:24:55+00:00",
+    "updated_at": "2026-05-17T14:09:31+00:00",
+    "estimated_time": "Delivered!",
+    "scheduled_for": "2026-05-17 12:30 (Halifax)"
+}

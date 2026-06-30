@@ -1,0 +1,105 @@
+{
+    "number": "8GFTK2",
+    "clover_id": "1GFPAVC8GFTK2",
+    "type": "delivery",
+    "status": "delivered",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-06-07T01:31:49+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-06-07T01:31:53+00:00",
+            "note": "Uber Direct rider dispatched"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-06-07T01:37:50+00:00",
+            "note": "Uber webhook: Pickup"
+        },
+        {
+            "status": "out_for_delivery",
+            "time": "2026-06-07T01:46:19+00:00",
+            "note": "Uber webhook: Pickup complete"
+        },
+        {
+            "status": "delivered",
+            "time": "2026-06-07T02:04:43+00:00",
+            "note": "Uber webhook: Delivered"
+        }
+    ],
+    "customer": {
+        "name": "Kushagr Deshwal",
+        "phone": "9024520210",
+        "email": "kdeshwal98@gmail.com",
+        "address": "53 Manor Lane",
+        "city": "Halifax",
+        "postal": "B3M3M6"
+    },
+    "items": [
+        {
+            "name": "Chilli Paneer Pizza",
+            "quantity": 1,
+            "total": 2399,
+            "modifiers": [
+                {
+                    "group_id": "D2D5SKHFRSQTC",
+                    "group_name": "Choice of Pizza",
+                    "id": "YM7ZN7W4DSR02",
+                    "name": "XL 16Inch",
+                    "price_cents": 1500
+                }
+            ]
+        },
+        {
+            "name": "Creamy Dip",
+            "quantity": 1,
+            "total": 150,
+            "modifiers": []
+        },
+        {
+            "name": "Dips",
+            "quantity": 2,
+            "total": 450,
+            "modifiers": [
+                {
+                    "group_id": "8J99WGZGQXTQJ",
+                    "group_name": "Dip Choice",
+                    "id": "BZMQ00Y20WQAY",
+                    "name": "Creamy Garlic",
+                    "price_cents": 225
+                }
+            ]
+        }
+    ],
+    "subtotal": "29.99",
+    "tax": "4.20",
+    "delivery_fee": "7.99",
+    "tip": "4.50",
+    "total": "46.68",
+    "payment": {
+        "status": "paid",
+        "last4": "0045",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=8GFTK2",
+    "uber_delivery": {
+        "id": "del_5xfvuTSkQmCD2Lxj2HRyAg",
+        "status": "delivered",
+        "tracking_url": "https:\/\/delivery.uber.com\/ca\/orders\/e717efb9-34a4-4260-83d8-bc63d8747202",
+        "pickup_eta": null,
+        "dropoff_eta": null,
+        "fee": 1481,
+        "courier": {
+            "name": "FNU G.",
+            "phone": "+19027068600",
+            "vehicle": "car"
+        },
+        "time": "2026-06-07T01:31:53+00:00"
+    },
+    "placed_at": "2026-06-07T01:31:49+00:00",
+    "updated_at": "2026-06-07T02:04:43+00:00",
+    "estimated_time": "30-45 min"
+}

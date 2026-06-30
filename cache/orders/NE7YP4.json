@@ -1,0 +1,90 @@
+{
+    "number": "NE7YP4",
+    "clover_id": "GJGFJGBNE7YP4",
+    "type": "pickup",
+    "status": "picked_up",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-05-28T20:00:30+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "ready_for_pickup",
+            "time": "2026-05-28T20:24:20+00:00",
+            "note": "Ready for pickup (auto)"
+        },
+        {
+            "status": "picked_up",
+            "time": "2026-06-14T16:24:32+00:00",
+            "note": "Picked up (auto)"
+        }
+    ],
+    "customer": {
+        "name": "Bailey arsenault",
+        "phone": "9024123173",
+        "email": "arsenaultbailey1@gmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Any Medium 1 Topping Pizza",
+            "quantity": 1,
+            "total": 1599,
+            "modifiers": [
+                {
+                    "group_id": "AGZGCCRGYH4S4",
+                    "group_name": "Choice of Pizza Size",
+                    "id": "994SY98HRJQXW",
+                    "name": "XL",
+                    "price_cents": 200
+                },
+                {
+                    "group_id": "MYEGKE335BDAP",
+                    "group_name": "Choose Any 1 Topping For Pizza",
+                    "id": "JJEFHB7PGN8PC",
+                    "name": "Pepperoni",
+                    "price_cents": 0
+                }
+            ]
+        },
+        {
+            "name": "Classic Donair Wrap",
+            "quantity": 1,
+            "total": 1499,
+            "modifiers": [
+                {
+                    "group_id": "45FE53J1MDCAW",
+                    "group_name": "Choose Wrap",
+                    "id": "23GG236K0DX5J",
+                    "name": "Large",
+                    "price_cents": 600
+                }
+            ]
+        },
+        {
+            "name": "Parmesan Bites",
+            "quantity": 1,
+            "total": 699,
+            "modifiers": []
+        }
+    ],
+    "subtotal": "37.97",
+    "tax": "5.32",
+    "delivery_fee": "0.00",
+    "tip": "5.70",
+    "total": "48.99",
+    "payment": {
+        "status": "paid",
+        "last4": "4689",
+        "brand": "MC"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=NE7YP4",
+    "uber_delivery": null,
+    "placed_at": "2026-05-28T20:00:30+00:00",
+    "updated_at": "2026-06-14T16:24:32+00:00",
+    "estimated_time": "Picked up!",
+    "scheduled_for": "2026-05-28 17:30 (Halifax)"
+}

@@ -1,0 +1,49 @@
+{
+    "number": "6V78PR",
+    "clover_id": "QADT63V6V78PR",
+    "type": "pickup",
+    "status": "picked_up",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-04-07T01:39:11+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "picked_up",
+            "time": "2026-04-07T02:33:27+00:00",
+            "note": "Picked up (auto)"
+        }
+    ],
+    "customer": {
+        "name": "Ahmed",
+        "phone": "9024882228",
+        "email": "ahmedalwarith@gmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Maynards Fuzzy Peach 64g",
+            "quantity": 1,
+            "total": 225,
+            "modifiers": []
+        }
+    ],
+    "subtotal": "2.25",
+    "tax": "0.32",
+    "delivery_fee": "0.00",
+    "tip": "0.00",
+    "total": "2.57",
+    "payment": {
+        "status": "paid",
+        "last4": "1277",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=6V78PR",
+    "uber_delivery": null,
+    "placed_at": "2026-04-07T01:39:11+00:00",
+    "updated_at": "2026-04-07T02:33:27+00:00",
+    "estimated_time": "Picked up!"
+}

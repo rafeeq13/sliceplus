@@ -1,0 +1,44 @@
+{
+    "number": "38B9QP",
+    "clover_id": "XHERQQG38B9QP",
+    "type": "pickup",
+    "status": "placed",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-04-02T05:35:17+00:00",
+            "note": "Order placed and paid"
+        }
+    ],
+    "customer": {
+        "name": "Muhammad Usama",
+        "phone": "4534543543543535",
+        "email": "upwork.usama715@gmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Ranch",
+            "quantity": 1,
+            "total": 150,
+            "modifiers": []
+        }
+    ],
+    "subtotal": "1.50",
+    "tax": "0.21",
+    "delivery_fee": "0.00",
+    "tip": "0.00",
+    "total": "1.71",
+    "payment": {
+        "status": "paid",
+        "last4": "2987",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=38B9QP",
+    "uber_delivery": null,
+    "placed_at": "2026-04-02T05:35:17+00:00",
+    "updated_at": "2026-04-02T05:35:17+00:00",
+    "estimated_time": "20-30 min"
+}

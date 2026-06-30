@@ -1,0 +1,267 @@
+[
+    {
+        "id": "4WCHW2VA5Y3R4",
+        "name": "Slices",
+        "sort_order": 0
+    },
+    {
+        "id": "W6Y30AMXW3KRY",
+        "name": "Combos",
+        "sort_order": 1
+    },
+    {
+        "id": "HV3SHXBRFJYVW",
+        "name": "Best Deals-1",
+        "sort_order": 2
+    },
+    {
+        "id": "6VFCRBH0C0BFM",
+        "name": "Weekly Special Deals",
+        "sort_order": 3
+    },
+    {
+        "id": "KV2MKDHVK6324",
+        "name": "Gourmet Pizzas-1",
+        "sort_order": 4
+    },
+    {
+        "id": "4KVEKADPT042M",
+        "name": "Special Pizza",
+        "sort_order": 5
+    },
+    {
+        "id": "4AA1D7QHR0TT8",
+        "name": "Indian Pizza",
+        "sort_order": 6
+    },
+    {
+        "id": "HG953QWYP8DKY",
+        "name": "Build Your Own Pizza-1",
+        "sort_order": 7
+    },
+    {
+        "id": "4T34NEH0Z9A6G",
+        "name": "Extra Toppings",
+        "sort_order": 8
+    },
+    {
+        "id": "PVH5RN7JH1ZET",
+        "name": "Garlic Fingers-1",
+        "sort_order": 9
+    },
+    {
+        "id": "MTXMW1SXG5SFM",
+        "name": "Side's-1",
+        "sort_order": 10
+    },
+    {
+        "id": "PP9M15EFZWXGE",
+        "name": "Dips",
+        "sort_order": 11
+    },
+    {
+        "id": "V8YSEWNN984JP",
+        "name": "Ice Cream",
+        "sort_order": 12
+    },
+    {
+        "id": "418J1BVN9XKZ4",
+        "name": "Desserts",
+        "sort_order": 13
+    },
+    {
+        "id": "E4W19YSWYQ1CC",
+        "name": "Chip's",
+        "sort_order": 14
+    },
+    {
+        "id": "ZCRQ10ZYREJPG",
+        "name": "Energy Drink",
+        "sort_order": 15
+    },
+    {
+        "id": "240C3Q3GTJTXG",
+        "name": "Juice",
+        "sort_order": 16
+    },
+    {
+        "id": "HPWJ8N4EN2QVY",
+        "name": "Water",
+        "sort_order": 17
+    },
+    {
+        "id": "NR4EDGEKDTPTC",
+        "name": "Milk",
+        "sort_order": 18
+    },
+    {
+        "id": "QXHCB3X85QBAC",
+        "name": "Soda",
+        "sort_order": 19
+    },
+    {
+        "id": "M43WNPY8WTG56",
+        "name": "Sports Drink-2",
+        "sort_order": 20
+    },
+    {
+        "id": "TXY7E1VZKRR1J",
+        "name": "Chocolate",
+        "sort_order": 21
+    },
+    {
+        "id": "S93KE58WD5S1J",
+        "name": "Cake",
+        "sort_order": 22
+    },
+    {
+        "id": "CK2QAHN83ZXQ4",
+        "name": "Meat Snacks",
+        "sort_order": 23
+    },
+    {
+        "id": "VDC66NHXEYBBT",
+        "name": "Nuts",
+        "sort_order": 24
+    },
+    {
+        "id": "448329P0TR530",
+        "name": "Candy",
+        "sort_order": 25
+    },
+    {
+        "id": "4FRXGCB5TR1NP",
+        "name": "Gum",
+        "sort_order": 26
+    },
+    {
+        "id": "GJ13DMYJY41FW",
+        "name": "Cigarettes",
+        "sort_order": 27
+    },
+    {
+        "id": "PHX1K7PH2SQKR",
+        "name": "Vape",
+        "sort_order": 28
+    },
+    {
+        "id": "MXY22CSZYPDSC",
+        "name": "Scratch Cards",
+        "sort_order": 29
+    },
+    {
+        "id": "CF8NKF45BVQH0",
+        "name": "Lotto",
+        "sort_order": 30
+    },
+    {
+        "id": "N43PQN39695XM",
+        "name": "Webcash",
+        "sort_order": 31
+    },
+    {
+        "id": "AQ70TFEH3TR0G",
+        "name": "Desserts -1",
+        "sort_order": 32
+    },
+    {
+        "id": "CP1YJ530BNTKE",
+        "name": "Munchies-1",
+        "sort_order": 33
+    },
+    {
+        "id": "X50W43R10F5ZT",
+        "name": "Chips-1",
+        "sort_order": 34
+    },
+    {
+        "id": "TRE2YHAZAXKTJ",
+        "name": "Best Deals",
+        "sort_order": 35
+    },
+    {
+        "id": "5DTJVWQQZ3HGT",
+        "name": "Sports Drinks-1",
+        "sort_order": 36
+    },
+    {
+        "id": "AFWY2VRF7EAPW",
+        "name": "Energy Drinks-1",
+        "sort_order": 37
+    },
+    {
+        "id": "XF4MCW26K537E",
+        "name": "Beverages-1",
+        "sort_order": 38
+    },
+    {
+        "id": "46PFE8BED6TKY",
+        "name": "Weekday Specials",
+        "sort_order": 39
+    },
+    {
+        "id": "9EEDCYZJB06E0",
+        "name": "Build Your Own Pizza",
+        "sort_order": 40
+    },
+    {
+        "id": "M2SNGN5KQ367Y",
+        "name": "Gourmet Pizzas",
+        "sort_order": 41
+    },
+    {
+        "id": "9D9Q2MBYWBBJY",
+        "name": "Desi Style Pizzas",
+        "sort_order": 42
+    },
+    {
+        "id": "9XM6CDX4MZV9R",
+        "name": "Special Pizzas",
+        "sort_order": 43
+    },
+    {
+        "id": "6MW72AHVPJN9E",
+        "name": "Garlic Fingers",
+        "sort_order": 44
+    },
+    {
+        "id": "HY8VB4613KPRG",
+        "name": "Panzoroti",
+        "sort_order": 45
+    },
+    {
+        "id": "EWM64N6F1CRP6",
+        "name": "Side's",
+        "sort_order": 46
+    },
+    {
+        "id": "B548FET8915VA",
+        "name": "Dessert's",
+        "sort_order": 47
+    },
+    {
+        "id": "D8P6QPZR12J3Y",
+        "name": "Sports Drinks",
+        "sort_order": 48
+    },
+    {
+        "id": "SME8S80TR630W",
+        "name": "Munchies",
+        "sort_order": 49
+    },
+    {
+        "id": "KFCC7F2TMX81Y",
+        "name": "Chips",
+        "sort_order": 50
+    },
+    {
+        "id": "4J2KVC9AYAQXM",
+        "name": "Energy Drinks",
+        "sort_order": 51
+    },
+    {
+        "id": "HV6J8SFH9SFAG",
+        "name": "Beverages",
+        "sort_order": 52
+    }
+]

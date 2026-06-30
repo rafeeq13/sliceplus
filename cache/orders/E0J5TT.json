@@ -1,0 +1,60 @@
+{
+    "number": "E0J5TT",
+    "clover_id": "7MXTGC3E0J5TT",
+    "type": "pickup",
+    "status": "placed",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-06-05T18:46:23+00:00",
+            "note": "Order placed and paid"
+        }
+    ],
+    "customer": {
+        "name": "Rowan Theakston",
+        "phone": "9028903937",
+        "email": "lrtheakston@gmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Any Medium Pizza + Small Garlic Fingers",
+            "quantity": 1,
+            "total": 2499,
+            "modifiers": [
+                {
+                    "group_id": "ENN9RQC5F0TG8",
+                    "group_name": "Choice of Garlic Finger",
+                    "id": "JF6TZXTTR2BNM",
+                    "name": "Original Garlic Fingers",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "EET9SEVQEQ4HA",
+                    "group_name": "Choice of Medium Pizza",
+                    "id": "JFPNGMDG36XFY",
+                    "name": "Pepperoni Pizza",
+                    "price_cents": 0
+                }
+            ]
+        }
+    ],
+    "subtotal": "24.99",
+    "tax": "3.50",
+    "delivery_fee": "0.00",
+    "tip": "3.75",
+    "total": "32.24",
+    "payment": {
+        "status": "paid",
+        "last4": "4654",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=E0J5TT",
+    "uber_delivery": null,
+    "placed_at": "2026-06-05T18:46:23+00:00",
+    "updated_at": "2026-06-05T18:46:23+00:00",
+    "estimated_time": "Scheduled for 2026-06-05 17:15 (Halifax)",
+    "scheduled_for": "2026-06-05 17:15 (Halifax)"
+}

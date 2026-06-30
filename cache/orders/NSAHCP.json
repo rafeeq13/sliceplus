@@ -1,0 +1,121 @@
+{
+    "number": "NSAHCP",
+    "clover_id": "P9EZM06NSAHCP",
+    "type": "delivery",
+    "status": "delivered",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-05-24T14:02:55+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-05-24T14:02:59+00:00",
+            "note": "Uber Direct rider dispatched"
+        },
+        {
+            "status": "placed",
+            "time": "2026-05-24T14:03:03+00:00",
+            "note": "Uber webhook: Pending"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-05-24T14:06:03+00:00",
+            "note": "Uber webhook: Pickup"
+        },
+        {
+            "status": "out_for_delivery",
+            "time": "2026-05-24T14:21:01+00:00",
+            "note": "Out for delivery (auto)"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-05-24T14:21:20+00:00",
+            "note": "Uber webhook: Pickup"
+        },
+        {
+            "status": "out_for_delivery",
+            "time": "2026-05-24T14:28:05+00:00",
+            "note": "Uber webhook: Dropoff"
+        },
+        {
+            "status": "delivered",
+            "time": "2026-05-24T14:33:11+00:00",
+            "note": "Uber webhook: Delivered"
+        }
+    ],
+    "customer": {
+        "name": "Angie MacNeil",
+        "phone": "9027171349",
+        "email": "angie.macneil123@gmail.com",
+        "address": "5955 Veterans  Memorial Lane (Veterans Memorial Building)",
+        "city": "Halifax",
+        "postal": "B3H 2E1"
+    },
+    "items": [
+        {
+            "name": "Any 2XL Pizza + XL Garlic Fingers + 2L Pop",
+            "quantity": 1,
+            "total": 5599,
+            "modifiers": [
+                {
+                    "group_id": "V3NWGNNGPXT2G",
+                    "group_name": "Choice of First XL Pizza",
+                    "id": "MBRX5EMVG80G0",
+                    "name": "Works Pizza",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "54Q30K7R4T2N2",
+                    "group_name": "Choice of Second XL Pizza",
+                    "id": "A3DGDH79HY3PA",
+                    "name": "Hawaiian Classic Pizza",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "45KAP15M0HZ4G",
+                    "group_name": "Choose 2L Drink",
+                    "id": "H2FJE3JS3XEFY",
+                    "name": "Sprite",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "71S4CAJY6YN58",
+                    "group_name": "Choose XL Garlic Fingers",
+                    "id": "PRT1P7QZ2XW02",
+                    "name": "Bacon Lovers Garlic Fingers",
+                    "price_cents": 0
+                }
+            ]
+        }
+    ],
+    "subtotal": "55.99",
+    "tax": "7.84",
+    "delivery_fee": "7.99",
+    "tip": "11.20",
+    "total": "83.02",
+    "payment": {
+        "status": "paid",
+        "last4": "9016",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=NSAHCP",
+    "uber_delivery": {
+        "id": "del_fbXPM_5bSr--gIJP4Ttk2w",
+        "status": "delivered",
+        "tracking_url": "https:\/\/delivery.uber.com\/ca\/orders\/7db5cf33-fe5b-4abf-be80-824fe13b64db",
+        "pickup_eta": null,
+        "dropoff_eta": null,
+        "fee": 1139,
+        "courier": {
+            "name": "MIRAN K.",
+            "phone": "+19027068602",
+            "vehicle": "car"
+        },
+        "time": "2026-05-24T14:02:59+00:00"
+    },
+    "placed_at": "2026-05-24T14:02:55+00:00",
+    "updated_at": "2026-05-24T14:33:11+00:00",
+    "estimated_time": "On the way!"
+}

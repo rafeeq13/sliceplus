@@ -1,0 +1,64 @@
+{
+    "number": "5V53DG",
+    "clover_id": "VT5B8QC5V53DG",
+    "type": "pickup",
+    "status": "picked_up",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-04-05T19:14:42+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "picked_up",
+            "time": "2026-04-05T20:24:05+00:00",
+            "note": "Picked up (auto)"
+        }
+    ],
+    "customer": {
+        "name": "Carriann Parker",
+        "phone": "9025807343",
+        "email": "carriannparker@protonmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Any Medium 1 Topping Pizza",
+            "quantity": 1,
+            "total": 1399,
+            "modifiers": [
+                {
+                    "group_id": "AGZGCCRGYH4S4",
+                    "group_name": "Choice of Pizza Size",
+                    "id": "CW1PZ88WHMP6M",
+                    "name": "Medium",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "MYEGKE335BDAP",
+                    "group_name": "Choose Any 1 Topping For Pizza",
+                    "id": "6QC7VQQH5F3X6",
+                    "name": "Bacon",
+                    "price_cents": 0
+                }
+            ]
+        }
+    ],
+    "subtotal": "13.99",
+    "tax": "1.96",
+    "delivery_fee": "0.00",
+    "tip": "2.10",
+    "total": "18.05",
+    "payment": {
+        "status": "paid",
+        "last4": "0815",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=5V53DG",
+    "uber_delivery": null,
+    "placed_at": "2026-04-05T19:14:42+00:00",
+    "updated_at": "2026-04-05T20:24:05+00:00",
+    "estimated_time": "Picked up!"
+}

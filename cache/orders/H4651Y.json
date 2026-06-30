@@ -1,0 +1,95 @@
+{
+    "number": "H4651Y",
+    "clover_id": "H5ET53TH4651Y",
+    "type": "pickup",
+    "status": "placed",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-05-08T21:04:39+00:00",
+            "note": "Order placed and paid"
+        }
+    ],
+    "customer": {
+        "name": "Noah Carter",
+        "phone": "5068716047",
+        "email": "josiahcoombes@gmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Any 2 Foot Long Pizzas",
+            "quantity": 1,
+            "total": 1599,
+            "modifiers": [
+                {
+                    "group_id": "919FJNF8MXQKP",
+                    "group_name": "Choice of First FootLong Pizza",
+                    "id": "XJ1BTPTHM39FP",
+                    "name": "Meat Lovers",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "A2PRC7PATCRAG",
+                    "group_name": "Choice of Second FootLong Pizza",
+                    "id": "9C9MRVBYJ4JRA",
+                    "name": "Meat Lovers",
+                    "price_cents": 0
+                }
+            ]
+        },
+        {
+            "name": "Parmesan Bites",
+            "quantity": 1,
+            "total": 824,
+            "modifiers": [
+                {
+                    "group_id": "1EYHKK1AXK55R",
+                    "group_name": "Choose Base Topping",
+                    "id": "0ZZ3RDY14DJ1R",
+                    "name": "Bacon",
+                    "price_cents": 125
+                }
+            ]
+        },
+        {
+            "name": "Cookies",
+            "quantity": 1,
+            "total": 649,
+            "modifiers": [
+                {
+                    "group_id": "0J9WXZJAB8WJ6",
+                    "group_name": "Choose Size",
+                    "id": "7ADAWX6CZR12C",
+                    "name": "6 Pcs",
+                    "price_cents": 500
+                },
+                {
+                    "group_id": "SEDJSR6B4MAR6",
+                    "group_name": "Choose Chocolate",
+                    "id": "SAHEW8KHNWAE4",
+                    "name": "Double Chocolate",
+                    "price_cents": 0
+                }
+            ]
+        }
+    ],
+    "subtotal": "30.72",
+    "tax": "4.30",
+    "delivery_fee": "0.00",
+    "tip": "0.00",
+    "total": "35.02",
+    "payment": {
+        "status": "paid",
+        "last4": "6319",
+        "brand": "MC"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=H4651Y",
+    "uber_delivery": null,
+    "placed_at": "2026-05-08T21:04:39+00:00",
+    "updated_at": "2026-05-08T21:04:39+00:00",
+    "estimated_time": "Scheduled for 2026-05-08 22:30 (Halifax)",
+    "scheduled_for": "2026-05-08 22:30 (Halifax)"
+}

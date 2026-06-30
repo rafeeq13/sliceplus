@@ -1,0 +1,52 @@
+{
+    "number": "Q1XB02",
+    "clover_id": "KMKAHPSQ1XB02",
+    "type": "pickup",
+    "status": "placed",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-04-28T22:02:11+00:00",
+            "note": "Order placed and paid"
+        }
+    ],
+    "customer": {
+        "name": "Emily Smart",
+        "phone": "19024886182",
+        "email": "Reid.Em@outlook.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Original Garlic Fingers",
+            "quantity": 1,
+            "total": 1699,
+            "modifiers": [
+                {
+                    "group_id": "ZFKYR4XM77FQA",
+                    "group_name": "Garlic Fingers Size",
+                    "id": "S6NFGA9381FHJ",
+                    "name": "Xl 16Inch",
+                    "price_cents": 400
+                }
+            ]
+        }
+    ],
+    "subtotal": "16.99",
+    "tax": "2.38",
+    "delivery_fee": "0.00",
+    "tip": "2.55",
+    "total": "21.92",
+    "payment": {
+        "status": "paid",
+        "last4": "8575",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=Q1XB02",
+    "uber_delivery": null,
+    "placed_at": "2026-04-28T22:02:11+00:00",
+    "updated_at": "2026-04-28T22:02:11+00:00",
+    "estimated_time": "20-30 min"
+}

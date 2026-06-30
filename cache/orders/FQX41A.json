@@ -1,0 +1,150 @@
+{
+    "number": "FQX41A",
+    "clover_id": "G91FBSDFQX41A",
+    "type": "pickup",
+    "status": "placed",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-06-05T23:10:56+00:00",
+            "note": "Order placed and paid"
+        }
+    ],
+    "customer": {
+        "name": "Eric Scobey",
+        "phone": "902-590-2713",
+        "email": "novascotiaburner@gmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Feasty Friday",
+            "quantity": 1,
+            "total": 3499,
+            "modifiers": [
+                {
+                    "group_id": "FS4ZKT14634HA",
+                    "group_name": "Choice of Pizza Topping",
+                    "id": "6YG1MYDQQW78R",
+                    "name": "Pepperoni",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "FS4ZKT14634HA",
+                    "group_name": "Choice of Pizza Topping",
+                    "id": "444HB3199EZD2",
+                    "name": "Italian Sausage",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "FS4ZKT14634HA",
+                    "group_name": "Choice of Pizza Topping",
+                    "id": "NVSBTSD12SV0C",
+                    "name": "Ground Beef",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "VXWB1S72758TR",
+                    "group_name": "Feast Friday",
+                    "id": "67WSGPHHCR4S2",
+                    "name": "XL (3 TOPPINGS)",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "VXWB1S72758TR",
+                    "group_name": "Feast Friday",
+                    "id": "HKR58BSXX0GHC",
+                    "name": "10x WINGS",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "VXWB1S72758TR",
+                    "group_name": "Feast Friday",
+                    "id": "2PXN81PCDT5C6",
+                    "name": "POTATO  WEDGES (70Z)",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "VXWB1S72758TR",
+                    "group_name": "Feast Friday",
+                    "id": "9N8NJNSNVBADR",
+                    "name": "2L POP",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "VXWB1S72758TR",
+                    "group_name": "Feast Friday",
+                    "id": "PH2EJDGP9Q606",
+                    "name": "2 DIP",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "TCRNS3SBRGESJ",
+                    "group_name": "Choice of 10x Wings Flavor",
+                    "id": "FCFTMHF11FMF6",
+                    "name": "Honey Garlic",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "5HFB8AJE2NJA0",
+                    "group_name": "Choice of 2L Drink",
+                    "id": "SP8166BS27CDR",
+                    "name": "Mountain Dew",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "F70JKRDJTN4RP",
+                    "group_name": "Choice of Dip Sauce",
+                    "id": "S6CQWDR0WJ77M",
+                    "name": "Creamy Garlic",
+                    "price_cents": 0
+                }
+            ]
+        },
+        {
+            "name": "710ml Bottle Drink",
+            "quantity": 1,
+            "total": 399,
+            "modifiers": [
+                {
+                    "group_id": "R1T7TYSTGPQYP",
+                    "group_name": "710ml Bottle Drink",
+                    "id": "8QCB7BKCDB508",
+                    "name": "Orange Crush 710ml",
+                    "price_cents": 0
+                }
+            ]
+        },
+        {
+            "name": "Dips",
+            "quantity": 1,
+            "total": 225,
+            "modifiers": [
+                {
+                    "group_id": "8J99WGZGQXTQJ",
+                    "group_name": "Dip Choice",
+                    "id": "AYWQ05EVZJCXE",
+                    "name": "Marinara",
+                    "price_cents": 225
+                }
+            ]
+        }
+    ],
+    "subtotal": "41.23",
+    "tax": "5.77",
+    "delivery_fee": "0.00",
+    "tip": "0.00",
+    "total": "47.00",
+    "payment": {
+        "status": "paid",
+        "last4": "9000",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=FQX41A",
+    "uber_delivery": null,
+    "placed_at": "2026-06-05T23:10:56+00:00",
+    "updated_at": "2026-06-05T23:10:56+00:00",
+    "estimated_time": "20-30 min"
+}

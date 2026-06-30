@@ -1,0 +1,74 @@
+{
+    "number": "6MNH84",
+    "clover_id": "A5A1S2Q6MNH84",
+    "type": "pickup",
+    "status": "placed",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-04-25T17:02:02+00:00",
+            "note": "Order placed and paid"
+        }
+    ],
+    "customer": {
+        "name": "Eric Scobey",
+        "phone": "902-590-2713",
+        "email": "novascotiaburner@gmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Any 2 Foot Long Pizzas",
+            "quantity": 1,
+            "total": 1599,
+            "modifiers": [
+                {
+                    "group_id": "919FJNF8MXQKP",
+                    "group_name": "Choice of First FootLong Pizza",
+                    "id": "XJ1BTPTHM39FP",
+                    "name": "Meat Lovers",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "A2PRC7PATCRAG",
+                    "group_name": "Choice of Second FootLong Pizza",
+                    "id": "N65NB3443T39A",
+                    "name": "BBQ Chicken",
+                    "price_cents": 0
+                }
+            ]
+        },
+        {
+            "name": "710ml Bottle Drink",
+            "quantity": 1,
+            "total": 399,
+            "modifiers": [
+                {
+                    "group_id": "R1T7TYSTGPQYP",
+                    "group_name": "710ml Bottle Drink",
+                    "id": "8QCB7BKCDB508",
+                    "name": "Orange Crush 710ml",
+                    "price_cents": 0
+                }
+            ]
+        }
+    ],
+    "subtotal": "19.98",
+    "tax": "2.80",
+    "delivery_fee": "0.00",
+    "tip": "0.00",
+    "total": "22.78",
+    "payment": {
+        "status": "paid",
+        "last4": "9000",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=6MNH84",
+    "uber_delivery": null,
+    "placed_at": "2026-04-25T17:02:02+00:00",
+    "updated_at": "2026-04-25T17:02:02+00:00",
+    "estimated_time": "Scheduled for 2026-04-25 17:00 (Halifax)",
+    "scheduled_for": "2026-04-25 17:00 (Halifax)"
+}

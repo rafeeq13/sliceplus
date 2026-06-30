@@ -1,0 +1,59 @@
+{
+    "number": "4C1894",
+    "clover_id": "232E6QX4C1894",
+    "type": "pickup",
+    "status": "placed",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-03-27T00:14:29+00:00",
+            "note": "Order placed and paid"
+        }
+    ],
+    "customer": {
+        "name": "Jeffrey Liberatore",
+        "phone": "15147933590",
+        "email": "jeffreyliberatore@gmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Pepperoni Pizza",
+            "quantity": 1,
+            "total": 1898,
+            "modifiers": [
+                {
+                    "group_id": "RN9CXQ7XGZWQY",
+                    "group_name": "Choice of Size",
+                    "id": "1QENDV5DH821C",
+                    "name": "Medium 12Inch",
+                    "price_cents": 800
+                },
+                {
+                    "group_id": "Z1KHRWDSM7T64",
+                    "group_name": "Choose Premium Topping",
+                    "id": "P074GK9T4NYZM",
+                    "name": "Mozzarella Cheese",
+                    "price_cents": 199
+                }
+            ]
+        }
+    ],
+    "subtotal": "18.98",
+    "tax": "2.66",
+    "delivery_fee": "0.00",
+    "tip": "2.85",
+    "total": "24.49",
+    "payment": {
+        "status": "paid",
+        "last4": "2511",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=4C1894",
+    "uber_delivery": null,
+    "placed_at": "2026-03-27T00:14:29+00:00",
+    "updated_at": "2026-03-27T00:14:29+00:00",
+    "estimated_time": "20-30 min"
+}

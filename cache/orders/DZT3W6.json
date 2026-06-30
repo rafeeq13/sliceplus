@@ -1,0 +1,64 @@
+{
+    "number": "DZT3W6",
+    "clover_id": "678GW4WDZT3W6",
+    "type": "pickup",
+    "status": "preparing",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-05-18T23:54:15+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-05-19T00:07:42+00:00",
+            "note": "Preparing (auto)"
+        }
+    ],
+    "customer": {
+        "name": "Patrick Gooden",
+        "phone": "9029814382",
+        "email": "growyourhealth17@gmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Any Medium 1 Topping Pizza",
+            "quantity": 1,
+            "total": 1399,
+            "modifiers": [
+                {
+                    "group_id": "AGZGCCRGYH4S4",
+                    "group_name": "Choice of Pizza Size",
+                    "id": "CW1PZ88WHMP6M",
+                    "name": "Medium",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "MYEGKE335BDAP",
+                    "group_name": "Choose Any 1 Topping For Pizza",
+                    "id": "BVTBMCYCFGPDJ",
+                    "name": "Italian Sausage",
+                    "price_cents": 0
+                }
+            ]
+        }
+    ],
+    "subtotal": "13.99",
+    "tax": "1.96",
+    "delivery_fee": "0.00",
+    "tip": "0.00",
+    "total": "15.95",
+    "payment": {
+        "status": "paid",
+        "last4": "5873",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=DZT3W6",
+    "uber_delivery": null,
+    "placed_at": "2026-05-18T23:54:15+00:00",
+    "updated_at": "2026-05-19T00:07:42+00:00",
+    "estimated_time": "10-15 min"
+}

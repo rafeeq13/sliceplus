@@ -1,0 +1,103 @@
+{
+    "number": "CFB812",
+    "clover_id": "6JN79WQCFB812",
+    "type": "delivery",
+    "status": "delivered",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-05-23T23:09:12+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-05-23T23:09:16+00:00",
+            "note": "Uber Direct rider dispatched"
+        },
+        {
+            "status": "placed",
+            "time": "2026-05-23T23:09:19+00:00",
+            "note": "Uber webhook: Pending"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-05-23T23:10:08+00:00",
+            "note": "Uber webhook: Pickup"
+        },
+        {
+            "status": "out_for_delivery",
+            "time": "2026-05-23T23:44:29+00:00",
+            "note": "Uber webhook: Pickup complete"
+        },
+        {
+            "status": "delivered",
+            "time": "2026-05-24T00:01:23+00:00",
+            "note": "Uber webhook: Delivered"
+        }
+    ],
+    "customer": {
+        "name": "Rene Benoit",
+        "phone": "5063991775",
+        "email": "benoit.renea@gmail.com",
+        "address": "1725 market street",
+        "city": "Halifax",
+        "postal": "BJ3 0G2"
+    },
+    "items": [
+        {
+            "name": "Any Medium Pizza + Small Garlic Fingers",
+            "quantity": 1,
+            "total": 2499,
+            "modifiers": [
+                {
+                    "group_id": "ENN9RQC5F0TG8",
+                    "group_name": "Choice of Garlic Finger",
+                    "id": "JF6TZXTTR2BNM",
+                    "name": "Original Garlic Fingers",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "EET9SEVQEQ4HA",
+                    "group_name": "Choice of Medium Pizza",
+                    "id": "9Y6T4NZ9KWMA4",
+                    "name": "Meat Lovers Pizza",
+                    "price_cents": 0
+                }
+            ]
+        },
+        {
+            "name": "Nachos",
+            "quantity": 1,
+            "total": 1199,
+            "modifiers": []
+        }
+    ],
+    "subtotal": "36.98",
+    "tax": "5.18",
+    "delivery_fee": "7.99",
+    "tip": "5.55",
+    "total": "55.70",
+    "payment": {
+        "status": "paid",
+        "last4": "1449",
+        "brand": "MC"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=CFB812",
+    "uber_delivery": {
+        "id": "del_OIDdpKhrRkeeSS4FaFdwDg",
+        "status": "delivered",
+        "tracking_url": "https:\/\/delivery.uber.com\/ca\/orders\/3880dda4-a86b-4647-9e49-2e056857700e",
+        "pickup_eta": null,
+        "dropoff_eta": null,
+        "fee": 1139,
+        "courier": {
+            "name": "VAHE M.",
+            "phone": "+19027068599",
+            "vehicle": "car"
+        },
+        "time": "2026-05-23T23:09:16+00:00"
+    },
+    "placed_at": "2026-05-23T23:09:12+00:00",
+    "updated_at": "2026-05-24T00:01:23+00:00",
+    "estimated_time": "30-45 min"
+}

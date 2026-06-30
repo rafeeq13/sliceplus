@@ -1,0 +1,2347 @@
+{
+    "gatorade-fruit-punch-591ml": {
+        "clover_id": "8Z3TDHJCDKM38",
+        "name": "Gatorade Fruit Punch 591mL",
+        "price": "2.99"
+    },
+    "cookies": {
+        "clover_id": "H07R7XYB3HDD8",
+        "name": "Cookies",
+        "price": "1.49"
+    },
+    "10pcs-chicken-bites": {
+        "clover_id": "V1T628B27QQHG",
+        "name": "10Pcs Chicken Bites",
+        "price": "11.99"
+    },
+    "chicken-nuggets": {
+        "clover_id": "CWHQE6KN80JRC",
+        "name": "Chicken Nuggets",
+        "price": "6.99"
+    },
+    "chicken-wings": {
+        "clover_id": "T4H528H2STPKM",
+        "name": "Chicken Wings",
+        "price": "9.99"
+    },
+    "desi-style-chicken-panzoroti-baked-": {
+        "clover_id": "EEENP1CZ10JMJ",
+        "name": "Desi Style Chicken Panzoroti ( Baked )",
+        "price": "12.99"
+    },
+    "desi-style-paneer-panzoroti-baked-": {
+        "clover_id": "8BAESX1NHPFKG",
+        "name": "Desi Style Paneer Panzoroti ( Baked )",
+        "price": "12.99"
+    },
+    "hawaiian-panzoroti-baked-": {
+        "clover_id": "R7YNZ960XQYTP",
+        "name": "Hawaiian Panzoroti ( Baked )",
+        "price": "12.99"
+    },
+    "cheese-lovers-panzoroti-baked-": {
+        "clover_id": "JH59KR4WZ2A12",
+        "name": "Cheese Lovers Panzoroti ( Baked )",
+        "price": "12.99"
+    },
+    "veggie-panzoroti-baked-": {
+        "clover_id": "ARF37XYF4EY2A",
+        "name": "Veggie Panzoroti ( Baked )",
+        "price": "12.99"
+    },
+    "meat-lovers-panzoroti-baked-": {
+        "clover_id": "KGYN516ZNGMBT",
+        "name": "Meat Lovers Panzoroti ( Baked )",
+        "price": "12.99"
+    },
+    "works-panzoroti-baked-": {
+        "clover_id": "60G4601WM3HX4",
+        "name": "Works Panzoroti ( Baked )",
+        "price": "12.99"
+    },
+    "bbq-chicken": {
+        "clover_id": "4PVPY2Z4RE06M",
+        "name": "BBQ Chicken",
+        "price": "9.99"
+    },
+    "hawaiian-pizza": {
+        "clover_id": "FFP508AXJVXWR",
+        "name": "Hawaiian Pizza",
+        "price": "9.99"
+    },
+    "cheese-lovers-pizza": {
+        "clover_id": "R8V7R0M96EC1W",
+        "name": "Cheese Lovers Pizza",
+        "price": "9.99"
+    },
+    "combination": {
+        "clover_id": "G6JK4D8ZE3ZXT",
+        "name": "Combination",
+        "price": "9.99"
+    },
+    "veggi-lovers-pizza": {
+        "clover_id": "E7958B95SZBDW",
+        "name": "Veggi Lovers Pizza",
+        "price": "8.99"
+    },
+    "pepperoni-pizza-halal-": {
+        "clover_id": "77FZ0SYMMG1MM",
+        "name": "Pepperoni Pizza (Halal)",
+        "price": "8.99"
+    },
+    "build-your-own-pizza-16-large": {
+        "clover_id": "602FDXRWC2N2R",
+        "name": "Build Your Own Pizza 16'' Large",
+        "price": "16.99"
+    },
+    "build-your-own-pizza-12-medium": {
+        "clover_id": "ZBNMDZCRWTYJJ",
+        "name": "Build Your Own Pizza 12'' Medium",
+        "price": "13.99"
+    },
+    "build-your-own-pizza-footlong": {
+        "clover_id": "VSR7EZDJ71B1E",
+        "name": "Build Your Own Pizza Footlong",
+        "price": "6.99"
+    },
+    "sunday-special": {
+        "clover_id": "N77M37S8045VT",
+        "name": "Sunday Special",
+        "price": "13.99"
+    },
+    "nacho-saturday": {
+        "clover_id": "A996P71ZHM4Z2",
+        "name": "Nacho Saturday",
+        "price": "12.99"
+    },
+    "feast-friday": {
+        "clover_id": "G856NJQP4WYSM",
+        "name": "Feast Friday",
+        "price": "29.99"
+    },
+    "choice-of-2x-footlong-pizza": {
+        "clover_id": "SD0WKMH9TSQQ2",
+        "name": "Choice of 2x FootLong Pizza",
+        "price": "13.99"
+    },
+    "footlong-thursday": {
+        "clover_id": "WN0SB3TZ2WST0",
+        "name": "Footlong Thursday",
+        "price": "7.99"
+    },
+    "wings-wednesday": {
+        "clover_id": "AAG3YBDZ0386M",
+        "name": "Wings Wednesday",
+        "price": "9.99"
+    },
+    "toonie-tuesday": {
+        "clover_id": "H2X5E7FXHFQTT",
+        "name": "Toonie Tuesday",
+        "price": "8.99"
+    },
+    "2-foot-long-pizza-710ml-pop": {
+        "clover_id": "1N1V4C31WRGYC",
+        "name": "2 Foot Long Pizza + 710ml Pop",
+        "price": "20.99"
+    },
+    "family-special-combo-2-16-pizza-16-garlic-fingers-2l-pop-2-dips": {
+        "clover_id": "YAR9DM6Q7XCPY",
+        "name": "Family Special Combo - 2*16\u201d Pizza + 16\u201d Garlic Fingers + 2L pop + 2 Dips",
+        "price": "59.99"
+    },
+    "12-pizza-8pc-chicken-bites-1-can-pop": {
+        "clover_id": "NASTG68RF51K4",
+        "name": "12\u201d pizza + 8pc Chicken bites + 1 can pop",
+        "price": "28.99"
+    },
+    "foot-long-pizza-1-can-pop-1-dip": {
+        "clover_id": "MK3VMSQ0E6D52",
+        "name": "Foot Long pizza + 1 Can pop + 1 Dip",
+        "price": "11.99"
+    },
+    "max-monday": {
+        "clover_id": "J0S80S1REA7XW",
+        "name": "Max Monday",
+        "price": "11.99"
+    },
+    "16-pizza-8pc-wings-2l-pop-or-3-cans": {
+        "clover_id": "MDSHNQJ06X32W",
+        "name": "16\u201d Pizza + 8pc Wings + 2L pop or 3 cans",
+        "price": "39.99"
+    },
+    "2-medium-pizza-any-kind-": {
+        "clover_id": "KX4DPQTPTPAVW",
+        "name": "2 Medium Pizza (Any kind)",
+        "price": "34.99"
+    },
+    "2-large-pizza-any-kind-": {
+        "clover_id": "7KBBRQAPC33FE",
+        "name": "2 Large pizza (Any kind)",
+        "price": "41.99"
+    },
+    "16-pizza-16-garlic-fingers": {
+        "clover_id": "0C9YTW88PT1PW",
+        "name": "16\u201d pizza + 16\u201d Garlic fingers",
+        "price": "35.99"
+    },
+    "12-pizza-12-garlic-fingers": {
+        "clover_id": "40M8W8W8GSSVC",
+        "name": "12\u201d pizza + 12\u201d Garlic fingers",
+        "price": "29.99"
+    },
+    "16-pizza-16-garlic-fingers-2l-pop-or-3-cans": {
+        "clover_id": "AX8MCJVDE0QSM",
+        "name": "16\u201d Pizza + 16\u201d Garlic fingers + 2L pop or 3 cans",
+        "price": "36.99"
+    },
+    "gun-bong": {
+        "clover_id": "ABRDVRQBWSBF2",
+        "name": "Gun Bong",
+        "price": "120.00"
+    },
+    "bong-fancy": {
+        "clover_id": "REWSHREA40MQ2",
+        "name": "Bong Fancy",
+        "price": "60.00"
+    },
+    "mini-mouse-bong": {
+        "clover_id": "33J0155EMD656",
+        "name": "Mini Mouse Bong",
+        "price": "75.00"
+    },
+    "hypnotik-bong": {
+        "clover_id": "0AGJ23KDJA7VT",
+        "name": "Hypnotik Bong",
+        "price": "55.00"
+    },
+    "oreo-cone": {
+        "clover_id": "C1BRBS60AWRKJ",
+        "name": "Oreo Cone",
+        "price": "3.95"
+    },
+    "lays-salt-n-vinegar-40g": {
+        "clover_id": "QABTVH6KY5V2T",
+        "name": "Lays Salt N Vinegar 40g",
+        "price": "1.69"
+    },
+    "rufflessour-cream-40g": {
+        "clover_id": "2ZFFQ0TNHGARM",
+        "name": "Rufflessour Cream 40g",
+        "price": "1.69"
+    },
+    "lays-bbq-40g": {
+        "clover_id": "3AZSCR9EBKMEW",
+        "name": "Lays Bbq 40g",
+        "price": "1.69"
+    },
+    "ruffles-40g": {
+        "clover_id": "X3R1JS7PBKD3P",
+        "name": "Ruffles 40g",
+        "price": "1.69"
+    },
+    "lays-classic-40-g": {
+        "clover_id": "GK7QH6HFXF50J",
+        "name": "Lays Classic 40 G",
+        "price": "1.69"
+    },
+    "doritos-red-45-g": {
+        "clover_id": "VAZXZB7P1H8TT",
+        "name": "Doritos Red 45 G",
+        "price": "1.69"
+    },
+    "milk-flavour-icecream": {
+        "clover_id": "CAP18D6S2MCE6",
+        "name": "Milk Flavour Icecream",
+        "price": "4.29"
+    },
+    "grape-icecream": {
+        "clover_id": "RB9Z4PBQV8EV8",
+        "name": "Grape Icecream",
+        "price": "4.29"
+    },
+    "alani-purple-cotton-candy": {
+        "clover_id": "39NENXZ11QGZA",
+        "name": "Alani Purple Cotton Candy",
+        "price": "3.29"
+    },
+    "fanta-710-ml": {
+        "clover_id": "R4JQYFJ1WQ2XW",
+        "name": "Fanta 710 Ml",
+        "price": "2.79"
+    },
+    "baskin-robinscchoc-mousse-royale": {
+        "clover_id": "HVSJVJ1EE7VZW",
+        "name": "Baskin Robinscchoc Mousse Royale",
+        "price": "4.29"
+    },
+    "redbull-peach-edition-250": {
+        "clover_id": "ZK8QX5QKM90JC",
+        "name": "Redbull Peach Edition 250",
+        "price": "3.99"
+    },
+    "redbull-ice-edition": {
+        "clover_id": "TQ767N9GBJEZ2",
+        "name": "Redbull Ice Edition",
+        "price": "3.99"
+    },
+    "mozzarella-sticks": {
+        "clover_id": "ZY759EP5ZB1TP",
+        "name": "Mozzarella Sticks",
+        "price": "7.99"
+    },
+    "jalape-o-poppers": {
+        "clover_id": "KWWYEDAQPFTEE",
+        "name": "Jalape\u00f1o Poppers",
+        "price": "8.99"
+    },
+    "jalape-o-poppers-large-10-pcs-": {
+        "clover_id": "YEZPQSVPA2D3Y",
+        "name": "Jalape\u00f1o Poppers Large ( 10 Pcs )",
+        "price": "8.99"
+    },
+    "jalape-o-poppers-small-6-pcs-": {
+        "clover_id": "5JTR677Q4RAT6",
+        "name": "Jalape\u00f1o Poppers Small ( 6 Pcs )",
+        "price": "15.99"
+    },
+    "loaded-fries": {
+        "clover_id": "75EPM1E1AQK0W",
+        "name": "Loaded Fries",
+        "price": "9.99"
+    },
+    "potato-wedges": {
+        "clover_id": "6VED2QZ3ND5JP",
+        "name": "Potato Wedges",
+        "price": "4.99"
+    },
+    "garlic-knots": {
+        "clover_id": "E0NAVA028V6JC",
+        "name": "Garlic Knots",
+        "price": "5.99"
+    },
+    "cinnamon-bites": {
+        "clover_id": "35QFJB082PNQR",
+        "name": "Cinnamon Bites",
+        "price": "6.99"
+    },
+    "parmesan-bites": {
+        "clover_id": "RGSQ554Y3Y7XP",
+        "name": "Parmesan Bites",
+        "price": "6.99"
+    },
+    "777-5-": {
+        "clover_id": "RRBA7A012G38W",
+        "name": "777 5$",
+        "price": "5.00"
+    },
+    "donair-sauce-3-5-oz": {
+        "clover_id": "YFZMZK1Q66RQA",
+        "name": "Donair Sauce 3.5 Oz",
+        "price": "2.29"
+    },
+    "9-1-foot-long-pizza-can-of-pop-1-dip": {
+        "clover_id": "WM2PNZTXHNYT6",
+        "name": "9.   1 Foot Long Pizza + Can Of Pop + 1 Dip",
+        "price": "11.99"
+    },
+    "8-12-pizza-8pc-chicken-bites-1-can-pop": {
+        "clover_id": "1500PSSP0KZXG",
+        "name": "8.  12'' Pizza + 8pc Chicken Bites + 1 Can Pop",
+        "price": "28.99"
+    },
+    "7-12-pizza-8pc-mozz-sticks-710ml-pop": {
+        "clover_id": "6TN5GTGJQR03Y",
+        "name": "7.   12'' Pizza + 8pc Mozz. Sticks + 710ml Pop",
+        "price": "30.99"
+    },
+    "6-16-pizza-8wings-2lpop": {
+        "clover_id": "YYQCW00G7Y6T0",
+        "name": "6.  16'' Pizza + 8wings + 2Lpop",
+        "price": "39.99"
+    },
+    "5-2-12-pizzas-any-kind-": {
+        "clover_id": "1195H1GQDY72G",
+        "name": "5.   2 \u00d7 12'' Pizzas (Any Kind)",
+        "price": "34.99"
+    },
+    "4-2-16-pizzas-any-kind-": {
+        "clover_id": "ZC9X6435K9714",
+        "name": "4.  2 \u00d7 16'' Pizzas (Any Kind)",
+        "price": "41.99"
+    },
+    "2-12-pizza-12-garlic-finger": {
+        "clover_id": "0N9EJ929QDWHC",
+        "name": "2.  12'' Pizza + 12'' Garlic Finger",
+        "price": "29.99"
+    },
+    "chicken-ranchero": {
+        "clover_id": "ZHD6NADXPX0B8",
+        "name": "Chicken Ranchero",
+        "price": "9.99"
+    },
+    "chicken-ceasar": {
+        "clover_id": "994MT11F3SWMR",
+        "name": "Chicken Ceasar",
+        "price": "9.99"
+    },
+    "greek-chicken": {
+        "clover_id": "RFF2S2KVQ19CJ",
+        "name": "Greek Chicken",
+        "price": "9.99"
+    },
+    "sliceplus-works": {
+        "clover_id": "BY9WZDCE0D06A",
+        "name": "Sliceplus Works",
+        "price": "9.99"
+    },
+    "sliceplus-special": {
+        "clover_id": "YN3DYXCCXWQ1W",
+        "name": "Sliceplus Special",
+        "price": "9.99"
+    },
+    "extra-toppings": {
+        "clover_id": "ZKK3QEYDHZ65W",
+        "name": "Extra Toppings",
+        "price": "0.00"
+    },
+    "nachos-large": {
+        "clover_id": "7323C2TXG1JFR",
+        "name": "Nachos Large",
+        "price": "11.99"
+    },
+    "panzoroti": {
+        "clover_id": "NVV8TXD6EC2MC",
+        "name": "Panzoroti",
+        "price": "12.99"
+    },
+    "chicken-wings-12-pc": {
+        "clover_id": "RSAE13J2J11Q2",
+        "name": "Chicken Wings 12 Pc",
+        "price": "16.99"
+    },
+    "chipotle-paneer": {
+        "clover_id": "GVDW0CEA9YFJ8",
+        "name": "Chipotle Paneer",
+        "price": "9.99"
+    },
+    "veevo-one-device": {
+        "clover_id": "2SKRDRAHR6Z4W",
+        "name": "Veevo One Device",
+        "price": "10.49"
+    },
+    "bong-purple": {
+        "clover_id": "QKGJTWZ8AZ6WM",
+        "name": "Bong Purple",
+        "price": "50.00"
+    },
+    "bong-pot-fancy": {
+        "clover_id": "2HFG4WS11QPQP",
+        "name": "Bong Pot Fancy",
+        "price": "50.00"
+    },
+    "bong-gift-pack-dark": {
+        "clover_id": "P1E6HWW0K9QKY",
+        "name": "Bong Gift Pack Dark",
+        "price": "37.99"
+    },
+    "bong-gift-pack-violet": {
+        "clover_id": "9D5NHRW2XMQ0W",
+        "name": "Bong Gift Pack Violet",
+        "price": "37.99"
+    },
+    "bong-medium": {
+        "clover_id": "F5W54ZV32EB7G",
+        "name": "Bong Medium",
+        "price": "35.00"
+    },
+    "ocb-lighter": {
+        "clover_id": "8FTJ8MYT8C25W",
+        "name": "Ocb Lighter",
+        "price": "2.59"
+    },
+    "kombucha-mango-passion": {
+        "clover_id": "7B1KVZ11XRTKR",
+        "name": "Kombucha Mango Passion",
+        "price": "2.49"
+    },
+    "kombucha-raspberry-lemonade": {
+        "clover_id": "94TWV307HP04Y",
+        "name": "Kombucha Raspberry Lemonade",
+        "price": "2.49"
+    },
+    "kombucha-wild-berry": {
+        "clover_id": "D5G2Q61SBE1W6",
+        "name": "Kombucha Wild Berry",
+        "price": "2.49"
+    },
+    "rockstar-dragon-fruit": {
+        "clover_id": "C5R80ZZAGYFRY",
+        "name": "Rockstar Dragon Fruit",
+        "price": "3.99"
+    },
+    "rockstar-mandarin-orange": {
+        "clover_id": "XRXB1K2YNC854",
+        "name": "Rockstar Mandarin Orange",
+        "price": "3.99"
+    },
+    "cove-rainbow-sherbet": {
+        "clover_id": "RD1V3YNC6FPSP",
+        "name": "Cove Rainbow Sherbet",
+        "price": "2.49"
+    },
+    "cove-pink-slushie": {
+        "clover_id": "JVN7H4H1AK7WG",
+        "name": "Cove Pink Slushie",
+        "price": "2.49"
+    },
+    "cove-lemon-sorbet": {
+        "clover_id": "C0EB36JD29C42",
+        "name": "Cove Lemon Sorbet",
+        "price": "2.49"
+    },
+    "protein-soda-gummy-bear": {
+        "clover_id": "HRC59MCDGPYVP",
+        "name": "Protein Soda Gummy Bear",
+        "price": "3.49"
+    },
+    "protein-soda-fuzzy-peach-rings": {
+        "clover_id": "1W8Q5P25T28R6",
+        "name": "Protein Soda Fuzzy Peach Rings",
+        "price": "3.49"
+    },
+    "protein-soda-cotton-candy": {
+        "clover_id": "F6PXY2KJBNVCC",
+        "name": "Protein Soda Cotton Candy",
+        "price": "3.49"
+    },
+    "monster-rio-punch": {
+        "clover_id": "1372FQVJRV9TP",
+        "name": "Monster Rio Punch",
+        "price": "3.99"
+    },
+    "monster-pacific-punch": {
+        "clover_id": "NKMBK4Q8SXPV4",
+        "name": "Monster Pacific Punch",
+        "price": "3.99"
+    },
+    "monster-pipeline-punch": {
+        "clover_id": "4JK9SMVMJVCRR",
+        "name": "Monster Pipeline Punch",
+        "price": "3.99"
+    },
+    "monster-rehab-green-tea": {
+        "clover_id": "FWC1B9XXGXTYW",
+        "name": "Monster Rehab Green Tea",
+        "price": "3.99"
+    },
+    "cheetos-puffs-mini": {
+        "clover_id": "5AVJ8XB5EN6QY",
+        "name": "Cheetos Puffs Mini",
+        "price": "1.29"
+    },
+    "doritos-mini": {
+        "clover_id": "8MKV166GY2NFW",
+        "name": "Doritos Mini",
+        "price": "1.29"
+    },
+    "lays-mini": {
+        "clover_id": "4J6R57B0XK3P8",
+        "name": "Lays Mini",
+        "price": "1.29"
+    },
+    "ruffles-mini": {
+        "clover_id": "377W8YV24PYVP",
+        "name": "Ruffles Mini",
+        "price": "1.29"
+    },
+    "miss-vickies-mini": {
+        "clover_id": "JA8XK577JJH1C",
+        "name": "Miss Vickies Mini",
+        "price": "1.29"
+    },
+    "mini-sun-chips": {
+        "clover_id": "JR0FFSFRDWF0A",
+        "name": "Mini Sun Chips",
+        "price": "1.29"
+    },
+    "smart-feed": {
+        "clover_id": "2KSE43YPNK148",
+        "name": "Smart Feed",
+        "price": "1.29"
+    },
+    "chacha-lime": {
+        "clover_id": "EV2P1ZFCXWEHR",
+        "name": "Chacha Lime",
+        "price": "4.49"
+    },
+    "melona-melon": {
+        "clover_id": "AGC4NWA59DVW6",
+        "name": "Melona Melon",
+        "price": "2.49"
+    },
+    "melona-banana": {
+        "clover_id": "SWQC51EVFDRQ0",
+        "name": "Melona Banana",
+        "price": "2.49"
+    },
+    "melona-purple-yam": {
+        "clover_id": "6PAR24ZYX1T78",
+        "name": "Melona Purple Yam",
+        "price": "2.49"
+    },
+    "melona-coconut": {
+        "clover_id": "2NWSG6E714G7E",
+        "name": "Melona Coconut",
+        "price": "2.49"
+    },
+    "lotte-screw-bar": {
+        "clover_id": "CRHZBE52RP4N2",
+        "name": "Lotte Screw Bar",
+        "price": "2.99"
+    },
+    "vuse-rich-tobacco-pods": {
+        "clover_id": "M6KXDVDTJT1FW",
+        "name": "Vuse Rich Tobacco Pods",
+        "price": "23.00"
+    },
+    "vuse-golden-tobacco-pods": {
+        "clover_id": "Q32HHDZREM28C",
+        "name": "Vuse Golden Tobacco Pods",
+        "price": "23.00"
+    },
+    "vuse-smooth-tobacco-pods": {
+        "clover_id": "T0S2F57TQ48ZW",
+        "name": "Vuse Smooth Tobacco Pods",
+        "price": "23.00"
+    },
+    "vuse-creamy-tobacco-pods": {
+        "clover_id": "M1E4VW7ZNHDFM",
+        "name": "Vuse Creamy Tobacco Pods",
+        "price": "23.00"
+    },
+    "vuse-clear-flavour-free-pods": {
+        "clover_id": "EM7PGS7JBQEEY",
+        "name": "Vuse Clear Flavour Free Pods",
+        "price": "23.00"
+    },
+    "marlboro-original-ks-25": {
+        "clover_id": "NQ6HN8PN3KKYG",
+        "name": "Marlboro Original KS 25",
+        "price": "18.99"
+    },
+    "marlboro-ks-25": {
+        "clover_id": "S66R1M040X0VP",
+        "name": "Marlboro Ks 25",
+        "price": "18.99"
+    },
+    "red-bull-peach-edition-473-ml": {
+        "clover_id": "7NH4C5X31R3DC",
+        "name": "Red Bull Peach Edition 473 Ml",
+        "price": "5.99"
+    },
+    "red-bull-summer-edition-473-ml": {
+        "clover_id": "ASTZNWVQ0X8X4",
+        "name": "Red Bull Summer Edition 473 Ml",
+        "price": "5.99"
+    },
+    "red-bull-ice-edition-473-ml": {
+        "clover_id": "ZC9V7V0N2TW9J",
+        "name": "Red Bull Ice Edition 473 Ml",
+        "price": "5.99"
+    },
+    "brisk-iced-tea-2-l": {
+        "clover_id": "PG3KD1C2GGS2Y",
+        "name": "Brisk Iced Tea 2 L",
+        "price": "3.99"
+    },
+    "diet-coke-355-ml": {
+        "clover_id": "GKY21NKKXA1M2",
+        "name": "Diet Coke 355 Ml",
+        "price": "1.99"
+    },
+    "cococola-cherry": {
+        "clover_id": "JXE25VMGW9D5E",
+        "name": "Cococola Cherry",
+        "price": "1.99"
+    },
+    "2-gatorade-4": {
+        "clover_id": "WTF5DCB627N0W",
+        "name": "2 Gatorade $4",
+        "price": "4.00"
+    },
+    "vuse-pro-one-golden-tobacco": {
+        "clover_id": "SW7Z0KBBVF3XJ",
+        "name": "Vuse Pro One Golden Tobacco",
+        "price": "21.99"
+    },
+    "vuse-pro-one-smooth-tobacco": {
+        "clover_id": "WH9KF7JH2WZ9R",
+        "name": "Vuse Pro One Smooth Tobacco",
+        "price": "21.99"
+    },
+    "vuse-pro-one-clear": {
+        "clover_id": "3YGFV6J9JYQA8",
+        "name": "Vuse Pro One Clear",
+        "price": "21.99"
+    },
+    "candylious-gummy": {
+        "clover_id": "C31SH127KTSCW",
+        "name": "Candylious Gummy",
+        "price": "3.99"
+    },
+    "mountain-dew-code-red": {
+        "clover_id": "E18NWZ71DWJFC",
+        "name": "Mountain Dew Code Red",
+        "price": "1.99"
+    },
+    "mountain-dew-baja-blast": {
+        "clover_id": "JKYJEHT3ZJ1R8",
+        "name": "Mountain Dew Baja Blast",
+        "price": "1.99"
+    },
+    "mountain-dew": {
+        "clover_id": "BQXTF874Q40X8",
+        "name": "Mountain Dew",
+        "price": "1.99"
+    },
+    "mountain-dew-voltage-respberry": {
+        "clover_id": "98GDMXZ38TSMP",
+        "name": "Mountain Dew Voltage Respberry",
+        "price": "1.99"
+    },
+    "fuze-iced-tea": {
+        "clover_id": "ZFHC06686Z98E",
+        "name": "Fuze Iced Tea",
+        "price": "1.99"
+    },
+    "canadian-classics-next-ks-25": {
+        "clover_id": "QBTCRTG6Z0AGM",
+        "name": "Canadian Classics Next Ks 25",
+        "price": "19.50"
+    },
+    "parliament-belmont-ks-25": {
+        "clover_id": "3YFZ0ARXBQAR6",
+        "name": "Parliament Belmont Ks 25",
+        "price": "19.67"
+    },
+    "canadian-classic-next-rs-25": {
+        "clover_id": "7Z9S55A6Y0VN8",
+        "name": "Canadian Classic Next Rs 25",
+        "price": "19.50"
+    },
+    "parliament-belmont-rs-25": {
+        "clover_id": "0P57ZJH0MQZGP",
+        "name": "Parliament Belmont Rs 25",
+        "price": "19.67"
+    },
+    "redbull-sudachi-250-ml": {
+        "clover_id": "B9HB4ZN4Z9876",
+        "name": "Redbull Sudachi 250 ML",
+        "price": "3.99"
+    },
+    "big-8-4-l": {
+        "clover_id": "YTFTVQ1QV589A",
+        "name": "Big 8 4 L",
+        "price": "3.99"
+    },
+    "777": {
+        "clover_id": "YBSKQ9C3D6YNR",
+        "name": "777",
+        "price": "10.00"
+    },
+    "7-11-21": {
+        "clover_id": "SPJ680F23KRNA",
+        "name": "7 11 21",
+        "price": "2.00"
+    },
+    "celsius-electric-vibe": {
+        "clover_id": "0NMYTCRQ69Y42",
+        "name": "Celsius Electric Vibe",
+        "price": "3.99"
+    },
+    "export-a-lighter": {
+        "clover_id": "AF9Y9ARW1ES28",
+        "name": "Export A Lighter",
+        "price": "3.99"
+    },
+    "camel-lighter": {
+        "clover_id": "HJV9AMFSEV80T",
+        "name": "Camel Lighter",
+        "price": "3.99"
+    },
+    "summer-fresh-hummus": {
+        "clover_id": "0H8W9KNMW036C",
+        "name": "Summer Fresh Hummus",
+        "price": "4.99"
+    },
+    "ruffles-all-dressed-612g": {
+        "clover_id": "0E4HDG53NYSTM",
+        "name": "Ruffles All Dressed 612g",
+        "price": "8.99"
+    },
+    "lays-classic-620-g": {
+        "clover_id": "HM1NXT2A4GBPC",
+        "name": "Lays Classic 620 G",
+        "price": "8.99"
+    },
+    "monster-punch-viking-berry": {
+        "clover_id": "S03RCHNFJKWNP",
+        "name": "Monster Punch Viking Berry",
+        "price": "3.99"
+    },
+    "alani-juicy-peach": {
+        "clover_id": "0K90QD9VXRFGR",
+        "name": "Alani Juicy Peach",
+        "price": "3.29"
+    },
+    "dentyne-white-spearmint": {
+        "clover_id": "GH9G9BSCBYAQG",
+        "name": "Dentyne White Spearmint",
+        "price": "4.26"
+    },
+    "7-up-watermelon-zero": {
+        "clover_id": "6RKSD2M2WRP6G",
+        "name": "7 Up Watermelon Zero",
+        "price": "1.99"
+    },
+    "pall-mall-full-rs-25": {
+        "clover_id": "VMPY5S6BRC6G0",
+        "name": "Pall Mall Full Rs 25",
+        "price": "20.68"
+    },
+    "nerds-berry": {
+        "clover_id": "YHEZN6XZ7GHP6",
+        "name": "Nerds Berry",
+        "price": "3.99"
+    },
+    "haribo-pico-balla": {
+        "clover_id": "CTGWGR699AJ46",
+        "name": "Haribo Pico Balla",
+        "price": "3.99"
+    },
+    "haribo-twin-snakes": {
+        "clover_id": "VW2QW7Y9N2Y4P",
+        "name": "Haribo Twin Snakes",
+        "price": "3.99"
+    },
+    "haribo-rainbow-strips": {
+        "clover_id": "H523J7WNBT9YE",
+        "name": "Haribo Rainbow Strips",
+        "price": "3.99"
+    },
+    "nerds-cherry-lemonade": {
+        "clover_id": "FJ0KT5TGP8E2G",
+        "name": "Nerds Cherry Lemonade",
+        "price": "3.99"
+    },
+    "sour-patch-berries": {
+        "clover_id": "RDKFR5H1B9B5Y",
+        "name": "Sour Patch Berries",
+        "price": "3.99"
+    },
+    "haribo-starmix": {
+        "clover_id": "5RK3E3N6Z62HP",
+        "name": "Haribo Starmix",
+        "price": "3.99"
+    },
+    "slushie-slice-combo": {
+        "clover_id": "NM6VQQN8SFWYT",
+        "name": "Slushie Slice Combo",
+        "price": "6.14"
+    },
+    "cottage-country-juice-berries": {
+        "clover_id": "1V7CG313GM7MW",
+        "name": "Cottage Country Juice Berries",
+        "price": "2.99"
+    },
+    "skittles": {
+        "clover_id": "DYEV5MDZDKK9T",
+        "name": "Skittles",
+        "price": "3.99"
+    },
+    "skittles-gummies": {
+        "clover_id": "W27RT2GTT2J36",
+        "name": "Skittles Gummies",
+        "price": "3.99"
+    },
+    "slushie": {
+        "clover_id": "DDDW1DM17EHJP",
+        "name": "Slushie",
+        "price": "3.29"
+    },
+    "7up-zero-710": {
+        "clover_id": "N8TAF8T12NMJM",
+        "name": "7up Zero 710",
+        "price": "3.99"
+    },
+    "macdonald-orginal": {
+        "clover_id": "C7PK0K7E9VZ6M",
+        "name": "Macdonald Orginal",
+        "price": "20.65"
+    },
+    "export-a-full": {
+        "clover_id": "FKTSYN9MAN5Q2",
+        "name": "Export A Full",
+        "price": "22.99"
+    },
+    "export-a-medium": {
+        "clover_id": "H6GY39GMBJ4HE",
+        "name": "Export A Medium",
+        "price": "22.99"
+    },
+    "monster-punch": {
+        "clover_id": "8ZG9V4D88PCYP",
+        "name": "Monster Punch",
+        "price": "3.99"
+    },
+    "drunstick-bites": {
+        "clover_id": "8DJDMK5TV79WY",
+        "name": "Drunstick Bites",
+        "price": "3.99"
+    },
+    "ruffles-sour-cream": {
+        "clover_id": "0E1PMZFGM1PMR",
+        "name": "Ruffles Sour Cream",
+        "price": "2.49"
+    },
+    "cottage-country-2-pack": {
+        "clover_id": "DW0B3WNN8KW08",
+        "name": "Cottage Country 2 Pack",
+        "price": "5.50"
+    },
+    "farmers-3-25-4l": {
+        "clover_id": "5YCG8RY6ZMWKY",
+        "name": "Farmers 3.25% 4L",
+        "price": "7.89"
+    },
+    "farmers-4l-1-": {
+        "clover_id": "HTFCT1HFNVJ5G",
+        "name": "Farmers 4L 1%",
+        "price": "7.89"
+    },
+    "farmers-4l-2-": {
+        "clover_id": "EVB9FTH4X6X0E",
+        "name": "Farmers 4L 2%",
+        "price": "7.89"
+    },
+    "2-million-vault": {
+        "clover_id": "S49R8MQH4F03A",
+        "name": "2 Million Vault",
+        "price": "20.00"
+    },
+    "gift-pack": {
+        "clover_id": "BXG8N4PCPVC96",
+        "name": "Gift Pack",
+        "price": "10.00"
+    },
+    "ld-standard-bold-rs-25": {
+        "clover_id": "WVWWX85XCJ5J2",
+        "name": "Ld Standard Bold Rs 25",
+        "price": "19.49"
+    },
+    "cottage-country-gum-wheelies": {
+        "clover_id": "AJ7BRYBJ52WHG",
+        "name": "Cottage Country Gum Wheelies",
+        "price": "2.99"
+    },
+    "cottage-country-pure-chocolate-almonds": {
+        "clover_id": "3J9XYP8SDRTDR",
+        "name": "Cottage Country Pure Chocolate Almonds",
+        "price": "2.99"
+    },
+    "cottage-country-hot-lips": {
+        "clover_id": "BM3PXYCGYGAY2",
+        "name": "Cottage Country Hot Lips",
+        "price": "2.99"
+    },
+    "cottage-country-sour-belts": {
+        "clover_id": "1DYE471FHAXPJ",
+        "name": "Cottage Country Sour Belts",
+        "price": "2.99"
+    },
+    "cottage-country-peach": {
+        "clover_id": "1AMA62TW7TNPW",
+        "name": "Cottage Country Peach",
+        "price": "2.99"
+    },
+    "cottage-country-sweet-fish": {
+        "clover_id": "2W2SYA136XRNW",
+        "name": "Cottage Country Sweet Fish",
+        "price": "2.99"
+    },
+    "cottage-country-big-foot": {
+        "clover_id": "4MKJS1714V33P",
+        "name": "Cottage Country Big Foot",
+        "price": "2.99"
+    },
+    "cottage-country-candy-corn": {
+        "clover_id": "7N7K2S6NMRAD2",
+        "name": "Cottage Country Candy Corn",
+        "price": "2.99"
+    },
+    "cottage-country-sour-dinos": {
+        "clover_id": "D0FKZD1VG5S3C",
+        "name": "Cottage Country Sour Dinos",
+        "price": "2.99"
+    },
+    "cottage-country-blue-raspberries": {
+        "clover_id": "W9HQ4QNH6H3AJ",
+        "name": "Cottage Country Blue Raspberries",
+        "price": "2.99"
+    },
+    "cottage-country-barbeque-peanuts": {
+        "clover_id": "FM9NAH8MWA340",
+        "name": "Cottage Country Barbeque Peanuts",
+        "price": "2.99"
+    },
+    "cottage-country-hikers-mix": {
+        "clover_id": "HFVYM0SZHX2M6",
+        "name": "Cottage Country Hikers Mix",
+        "price": "2.99"
+    },
+    "cottage-country-strawberry-licorice": {
+        "clover_id": "S4WGV49BS19DJ",
+        "name": "Cottage Country Strawberry Licorice",
+        "price": "2.99"
+    },
+    "cottage-country-english-mints": {
+        "clover_id": "N641JW1GNERPT",
+        "name": "Cottage Country English Mints",
+        "price": "2.99"
+    },
+    "cottage-country-wintergreen-mints": {
+        "clover_id": "DVMHH1GTSV34T",
+        "name": "Cottage Country Wintergreen Mints",
+        "price": "2.99"
+    },
+    "cottage-country-jujubes": {
+        "clover_id": "J5Q99WZ4SF86C",
+        "name": "Cottage Country Jujubes",
+        "price": "2.99"
+    },
+    "cottage-country-sour-bobcats": {
+        "clover_id": "VX3724V6KF0KT",
+        "name": "Cottage Country Sour Bobcats",
+        "price": "2.99"
+    },
+    "cottage-country-cola-bottles": {
+        "clover_id": "Z21N87Y36XVVG",
+        "name": "Cottage Country Cola Bottles",
+        "price": "2.99"
+    },
+    "cottage-country-salt-water-taffy": {
+        "clover_id": "R6BVQWBWYA30C",
+        "name": "Cottage Country Salt Water Taffy",
+        "price": "2.99"
+    },
+    "cottage-country-caramel-corn": {
+        "clover_id": "TM46X0RCHZVGC",
+        "name": "Cottage Country Caramel Corn",
+        "price": "2.99"
+    },
+    "alani-cotton-candy": {
+        "clover_id": "XNM1E2JS6DV72",
+        "name": "Alani Cotton Candy",
+        "price": "3.29"
+    },
+    "donair-monday": {
+        "clover_id": "6AT1B9PY7X92T",
+        "name": "Donair Monday",
+        "price": "8.99"
+    },
+    "gatorade-citron-lime-591ml": {
+        "clover_id": "RC0905SCPY9YY",
+        "name": "Gatorade Citron Lime 591mL",
+        "price": "2.99"
+    },
+    "2l-drink": {
+        "clover_id": "YV1XB78EK0AQA",
+        "name": "2L Drink",
+        "price": "4.99"
+    },
+    "710ml-bottle-drink": {
+        "clover_id": "JDYDW693703NY",
+        "name": "710ml Bottle Drink",
+        "price": "3.99"
+    },
+    "355ml-can-drink": {
+        "clover_id": "3CGBD8R4ZGNKY",
+        "name": "355ml Can Drink",
+        "price": "2.59"
+    },
+    "cane-sugar-soda-cream-soda": {
+        "clover_id": "VHJXZ2W3DTMP6",
+        "name": "Cane Sugar Soda Cream Soda",
+        "price": "4.29"
+    },
+    "cane-sugar-soda-berry-lemonade-soda": {
+        "clover_id": "61Z658HD3YN9P",
+        "name": "Cane Sugar Soda Berry Lemonade Soda",
+        "price": "4.29"
+    },
+    "cane-sugar-soda-orange-and-cream-soda": {
+        "clover_id": "PZ557M2YJDEBW",
+        "name": "Cane Sugar Soda Orange and Cream Soda",
+        "price": "4.29"
+    },
+    "cane-sugar-soda-blue-bubblegum-soda": {
+        "clover_id": "04KBB4MWF8N90",
+        "name": "Cane Sugar Soda Blue Bubblegum Soda",
+        "price": "4.29"
+    },
+    "cane-sugar-soda-root-beer": {
+        "clover_id": "Z0A5Y1HCT1FQC",
+        "name": "Cane Sugar Soda Root Beer",
+        "price": "4.29"
+    },
+    "cane-sugar-soda-strawberry-lime-soda": {
+        "clover_id": "0FX3BWW0FT5RE",
+        "name": "Cane Sugar Soda Strawberry Lime Soda",
+        "price": "4.29"
+    },
+    "stewart-s-fountain-classic-black-cherry-355-ml-": {
+        "clover_id": "S1SXF8NG17KZY",
+        "name": "Stewart's Fountain Classic Black Cherry (355 mL)",
+        "price": "4.29"
+    },
+    "stewart-s-fountain-classic-root-beer-355-ml-": {
+        "clover_id": "SRNXV6V5VEWCW",
+        "name": "Stewart's Fountain Classic Root Beer (355 mL)",
+        "price": "4.29"
+    },
+    "stewart-s-fountain-classic-orange-n-cream-355-ml-": {
+        "clover_id": "35M212V8GBM8G",
+        "name": "Stewart's Fountain Classic Orange 'N' Cream (355 mL)",
+        "price": "4.29"
+    },
+    "stewart-s-fountain-classic-key-lime-soda-355-ml-": {
+        "clover_id": "BAEM56DVBPGW8",
+        "name": "Stewart's Fountain Classic Key Lime Soda (355 mL)",
+        "price": "4.29"
+    },
+    "vitamin-water-pineapple-passionfruit-591-ml-": {
+        "clover_id": "A2BN658WRQC9G",
+        "name": "Vitamin Water Pineapple Passionfruit (591 mL)",
+        "price": "3.99"
+    },
+    "vitamin-water-lemonade-591-ml-": {
+        "clover_id": "A7M7QYAK2QDHM",
+        "name": "Vitamin Water Lemonade (591 mL)",
+        "price": "3.99"
+    },
+    "vitamin-water-blueberry-pomegranate-591-ml-": {
+        "clover_id": "VMF78W1407WDR",
+        "name": "Vitamin Water Blueberry Pomegranate (591 mL)",
+        "price": "3.99"
+    },
+    "gatorades-orange-591-ml-": {
+        "clover_id": "ZS631KVYSR06G",
+        "name": "Gatorades Orange (591 mL)",
+        "price": "3.99"
+    },
+    "gatorades-lemon-lime-591-ml-": {
+        "clover_id": "MS5E448908526",
+        "name": "Gatorades Lemon Lime (591 mL)",
+        "price": "3.99"
+    },
+    "gatorades-bleu-cool-591-ml-": {
+        "clover_id": "JP690B1RJ2ZRE",
+        "name": "Gatorades Bleu Cool (591 mL)",
+        "price": "3.99"
+    },
+    "gatorades-fruit-punch-591-ml-": {
+        "clover_id": "1A3SN7SD3PY8P",
+        "name": "Gatorades Fruit Punch (591 mL)",
+        "price": "3.99"
+    },
+    "taza-basil-drink-strawberry": {
+        "clover_id": "BJ48FMX2FQBK8",
+        "name": "Taza Basil Drink Strawberry",
+        "price": "3.99"
+    },
+    "taza-basil-drink-pomegranate": {
+        "clover_id": "VXYYP3PGAZ8SC",
+        "name": "Taza Basil Drink Pomegranate",
+        "price": "3.99"
+    },
+    "taza-basil-drink-pineapple": {
+        "clover_id": "VFYWRM8MG910P",
+        "name": "Taza Basil Drink Pineapple",
+        "price": "3.99"
+    },
+    "taza-basil-drink-mango": {
+        "clover_id": "WKZ87KG0F3QJ4",
+        "name": "Taza Basil Drink Mango",
+        "price": "5.59"
+    },
+    "zoa-fever-tree-premium-tonic-355-ml-": {
+        "clover_id": "RDBWVE940ZYXR",
+        "name": "Zoa Fever Tree Premium Tonic (355 mL)",
+        "price": "3.99"
+    },
+    "zoa-tropical-punch-355-ml-": {
+        "clover_id": "BKF7NRVWT32K2",
+        "name": "Zoa Tropical Punch (355 mL)",
+        "price": "3.99"
+    },
+    "zoa-mango-splash-355-ml-": {
+        "clover_id": "FY93VE3C9NZH0",
+        "name": "Zoa Mango Splash (355 mL)",
+        "price": "3.99"
+    },
+    "zoa-green-apple-355-ml-": {
+        "clover_id": "175T5SKE0GKD6",
+        "name": "Zoa Green Apple (355 mL)",
+        "price": "3.99"
+    },
+    "reign-storm-clean-energy-citrus-zest-zero-sugar-355-ml-": {
+        "clover_id": "GRQTH3PYDH19A",
+        "name": "Reign Storm Clean Energy Citrus Zest Zero Sugar (355 mL)",
+        "price": "3.99"
+    },
+    "reign-storm-kiwi-blend-355-ml-": {
+        "clover_id": "HRXKTPZETJBBT",
+        "name": "Reign Storm Kiwi Blend (355 mL)",
+        "price": "3.99"
+    },
+    "reign-storm-guava-strawberry-zero-sugar-355-ml-": {
+        "clover_id": "297K9BPG6QKTP",
+        "name": "Reign Storm Guava Strawberry Zero Sugar (355 mL)",
+        "price": "3.99"
+    },
+    "celsius-tropical-vibe-355-ml-": {
+        "clover_id": "EBREH46BSB59W",
+        "name": "Celsius Tropical Vibe (355 mL)",
+        "price": "4.99"
+    },
+    "celsius-peach-vibe-355-ml-": {
+        "clover_id": "BH2SHNKD3GWXM",
+        "name": "Celsius Peach Vibe (355 mL)",
+        "price": "4.99"
+    },
+    "celsius-arctic-vibe-355-ml-": {
+        "clover_id": "J8P33KQ3ZZW3A",
+        "name": "Celsius Arctic Vibe (355 mL)",
+        "price": "4.99"
+    },
+    "alani-sherbet-swirl-355-ml-": {
+        "clover_id": "PN8QCRB03R7V6",
+        "name": "Alani Sherbet Swirl (355 mL)",
+        "price": "3.99"
+    },
+    "alani-pink-slush-355-ml-": {
+        "clover_id": "NFW4ATECJGA3G",
+        "name": "Alani Pink Slush (355 mL)",
+        "price": "3.99"
+    },
+    "alani-cherry-twist-355-ml-": {
+        "clover_id": "ZZ92Z55H6VG32",
+        "name": "Alani Cherry Twist (355 mL)",
+        "price": "4.99"
+    },
+    "rock-star-black-cherry-473-ml-": {
+        "clover_id": "X4V6VR4QWD9TC",
+        "name": "Rock Star Black Cherry (473 mL)",
+        "price": "4.99"
+    },
+    "red-bull-sugarfree-473-ml-": {
+        "clover_id": "MV194ZGZZGA76",
+        "name": "Red Bull Sugarfree (473 mL)",
+        "price": "7.99"
+    },
+    "red-bull-winter-edition-iced-vanilla-berry-355-ml-": {
+        "clover_id": "DVTNYPX8CSJFY",
+        "name": "Red Bull Winter Edition (Iced Vanilla Berry) (355 mL)",
+        "price": "6.49"
+    },
+    "red-bull-sugar-free-355-ml-": {
+        "clover_id": "ZF1YXN8GSSN04",
+        "name": "Red Bull Sugar Free (355 mL)",
+        "price": "6.49"
+    },
+    "red-bull-sugar-free-250-ml-": {
+        "clover_id": "WZK9FAHVBP8EM",
+        "name": "Red Bull Sugar Free (250 mL)",
+        "price": "4.99"
+    },
+    "red-bull-sea-blue-edition-juneberry-250-ml-": {
+        "clover_id": "HKTVSDFTZZ65W",
+        "name": "Red Bull Sea Blue Edition (Juneberry) (250 mL)",
+        "price": "4.99"
+    },
+    "red-bull-red-edition-watermelon-250-ml-": {
+        "clover_id": "WVB21Z0GXHPFY",
+        "name": "Red Bull Red Edition (Watermelon) (250 mL)",
+        "price": "4.99"
+    },
+    "gatorade-orange-591ml": {
+        "clover_id": "KA9P1SEY10BQM",
+        "name": "Gatorade Orange 591mL",
+        "price": "2.99"
+    },
+    "gatorade-bleu-cool-591ml": {
+        "clover_id": "RXN5CK6WXDA5R",
+        "name": "Gatorade Bleu Cool 591mL",
+        "price": "2.99"
+    },
+    "vitamin-water-pineapple-passionfruit": {
+        "clover_id": "C5AYK9B9EEKCT",
+        "name": "Vitamin Water Pineapple Passionfruit",
+        "price": "2.99"
+    },
+    "vitamin-water-lemonade": {
+        "clover_id": "KAX3ENQQNDQRY",
+        "name": "Vitamin Water Lemonade",
+        "price": "2.99"
+    },
+    "vitamin-water-acai-blueberry-pomegranate": {
+        "clover_id": "B2T9JSZ5ZH8R4",
+        "name": "Vitamin Water Acai Blueberry Pomegranate",
+        "price": "2.99"
+    },
+    "gatorade-lime-591ml": {
+        "clover_id": "NC1Q6A1HCD7R2",
+        "name": "Gatorade Lime 591mL",
+        "price": "2.99"
+    },
+    "smartfood-white-cheddar": {
+        "clover_id": "TX33RQKAKNKE0",
+        "name": "Smartfood White Cheddar",
+        "price": "3.29"
+    },
+    "doritos-fromage-nacho-cheese-70-g-": {
+        "clover_id": "6FCE6NDAQGZ54",
+        "name": "Doritos Fromage Nacho Cheese (70 G)",
+        "price": "3.29"
+    },
+    "doritos-zesty-cheese-70-g-": {
+        "clover_id": "9D8TBK30XN52P",
+        "name": "Doritos Zesty Cheese (70 G)",
+        "price": "3.29"
+    },
+    "doritos-sweet-chilli-heat-70-g-": {
+        "clover_id": "E0T7RRR6W01BE",
+        "name": "Doritos Sweet Chilli Heat (70 G)",
+        "price": "3.29"
+    },
+    "pringles-bbq-39-g-": {
+        "clover_id": "BMWKBCHGDKGSC",
+        "name": "Pringles Bbq (39 G)",
+        "price": "2.59"
+    },
+    "pringles-sour-cream-39-g-": {
+        "clover_id": "DPXG0HX2VRXPC",
+        "name": "Pringles Sour Cream (39 G)",
+        "price": "2.59"
+    },
+    "pringles-original-39-g-": {
+        "clover_id": "FFV4FCTF2882R",
+        "name": "Pringles Original (39 G)",
+        "price": "2.59"
+    },
+    "ruffles-60g": {
+        "clover_id": "8YEM7MMHSR5EG",
+        "name": "Ruffles 60g",
+        "price": "2.49"
+    },
+    "lays-classic-70g": {
+        "clover_id": "SSW5J1BZVJRFT",
+        "name": "Lays Classic 70g",
+        "price": "2.49"
+    },
+    "donair-sauce-2-5oz": {
+        "clover_id": "CCJED6KSYZFJA",
+        "name": "Donair Sauce 2.5oz",
+        "price": "1.49"
+    },
+    "ranch": {
+        "clover_id": "NRZ1GN5TCPYPR",
+        "name": "Ranch",
+        "price": "1.50"
+    },
+    "heinz-cheddar-chipotle": {
+        "clover_id": "XA932XG3GWQH2",
+        "name": "Heinz Cheddar Chipotle",
+        "price": "1.50"
+    },
+    "sweet-sour-sauce": {
+        "clover_id": "86D2JN1XG74ME",
+        "name": "Sweet & Sour Sauce",
+        "price": "1.50"
+    },
+    "creamy-dip": {
+        "clover_id": "YRVDCANV5TD6R",
+        "name": "Creamy Dip",
+        "price": "1.50"
+    },
+    "bulk-candies": {
+        "clover_id": "C9MPYH9Q52666",
+        "name": "Bulk Candies",
+        "price": "5.29"
+    },
+    "sour-patch-kids": {
+        "clover_id": "NG8Q2CW4HY6GG",
+        "name": "Sour Patch Kids",
+        "price": "3.99"
+    },
+    "maynards-fuzzy-peach-64g": {
+        "clover_id": "34RK1NXG83EZJ",
+        "name": "Maynards Fuzzy Peach 64g",
+        "price": "2.25"
+    },
+    "tictac-fruit-adventure-29g": {
+        "clover_id": "GMZA833CWR0R0",
+        "name": "Tictac Fruit Adventure 29g",
+        "price": "2.99"
+    },
+    "tic-tac-orange-29g": {
+        "clover_id": "B7BJAGKYGD15R",
+        "name": "Tic Tac Orange 29g",
+        "price": "2.99"
+    },
+    "tic-tac-fresh-mint": {
+        "clover_id": "V743ZVKAHV9NA",
+        "name": "Tic Tac Fresh Mint",
+        "price": "2.99"
+    },
+    "sour-patch-kids-sour-cherry-blasters-64g": {
+        "clover_id": "GTJFMF62G2XGA",
+        "name": "Sour Patch Kids Sour Cherry Blasters 64g",
+        "price": "2.25"
+    },
+    "maynards-swedish-berries-64g": {
+        "clover_id": "A3KYT32Z387RT",
+        "name": "Maynards Swedish Berries 64g",
+        "price": "2.25"
+    },
+    "love-hearts": {
+        "clover_id": "00RM71D75AWAT",
+        "name": "Love Hearts",
+        "price": "0.80"
+    },
+    "fun-dip-40g": {
+        "clover_id": "1NKZNZTD1QV3Y",
+        "name": "Fun Dip 40g",
+        "price": "2.99"
+    },
+    "freezies-150ml": {
+        "clover_id": "BEF3GD4Z4VMFC",
+        "name": "Freezies 150ml",
+        "price": "1.25"
+    },
+    "hostess-cupcakes": {
+        "clover_id": "SAQD1RP8N1NVJ",
+        "name": "Hostess Cupcakes",
+        "price": "4.99"
+    },
+    "oh-caramel": {
+        "clover_id": "DPNV0488RTRPG",
+        "name": "Oh Caramel",
+        "price": "4.99"
+    },
+    "jos-louis": {
+        "clover_id": "X8VR7GQE3006G",
+        "name": "Jos Louis",
+        "price": "4.99"
+    },
+    "excel-gum": {
+        "clover_id": "QG0VETZPSGAAR",
+        "name": "Excel Gum",
+        "price": "2.99"
+    },
+    "chocolate-bars": {
+        "clover_id": "H3SF9DSDZ90AJ",
+        "name": "Chocolate Bars",
+        "price": "2.99"
+    },
+    "maynards": {
+        "clover_id": "80Y1RZCMXWRXC",
+        "name": "Maynards",
+        "price": "3.25"
+    },
+    "5-spearmint-peppermint-": {
+        "clover_id": "TCQGTC5PJ0TRT",
+        "name": "5 (Spearmint\/Peppermint)",
+        "price": "4.29"
+    },
+    "bubba-max": {
+        "clover_id": "447CK5ZBQ7MC2",
+        "name": "Bubba Max",
+        "price": "3.99"
+    },
+    "lik-m-aid-fun-dip": {
+        "clover_id": "FNSEGFD5F4YGM",
+        "name": "Lik-M-Aid Fun Dip",
+        "price": "3.99"
+    },
+    "hot-rod": {
+        "clover_id": "9A5QR7GY8YCB6",
+        "name": "Hot Rod",
+        "price": "2.29"
+    },
+    "hostess-twinkies": {
+        "clover_id": "0A57H3VZD2Z9J",
+        "name": "Hostess Twinkies",
+        "price": "3.99"
+    },
+    "hostess-cupcakes-80g": {
+        "clover_id": "8G6T97X7SNNAT",
+        "name": "Hostess Cupcakes 80g",
+        "price": "3.99"
+    },
+    "vachon-super-sandwich-ah-caramel": {
+        "clover_id": "WZ9ZW19Z82GNG",
+        "name": "Vachon Super Sandwich Ah Caramel",
+        "price": "3.99"
+    },
+    "vachon-jos-louis": {
+        "clover_id": "364QWZVXXXW78",
+        "name": "Vachon Jos Louis",
+        "price": "3.99"
+    },
+    "moritz-icy-squares": {
+        "clover_id": "49ZR5VAVV30AR",
+        "name": "Moritz-Icy Squares",
+        "price": "0.50"
+    },
+    "dairy-milk-38g": {
+        "clover_id": "JYXFDKP0HR2MT",
+        "name": "Dairy Milk 38g",
+        "price": "2.29"
+    },
+    "wunderbar-49g": {
+        "clover_id": "SQ2JB51SRZHYW",
+        "name": "Wunderbar 49g",
+        "price": "2.29"
+    },
+    "twix-50g": {
+        "clover_id": "MG5HM36FNDB9A",
+        "name": "Twix 50g",
+        "price": "2.29"
+    },
+    "snickers-52g": {
+        "clover_id": "PGA2KXXEQBP90",
+        "name": "Snickers 52g",
+        "price": "2.29"
+    },
+    "smarties-45g": {
+        "clover_id": "GY3BRB4ENV8F0",
+        "name": "Smarties 45g",
+        "price": "2.29"
+    },
+    "reeses-peanut-butter-cups-46g": {
+        "clover_id": "XECCSXWGCM8HT",
+        "name": "Reeses Peanut Butter Cups 46g",
+        "price": "2.99"
+    },
+    "mr-big-50g": {
+        "clover_id": "CVQRRBGWN3W6T",
+        "name": "Mr Big 50g",
+        "price": "2.29"
+    },
+    "mars-52g": {
+        "clover_id": "ESZBM1RAF6BX4",
+        "name": "Mars 52g",
+        "price": "2.29"
+    },
+    "kitkat-45g": {
+        "clover_id": "3M2JAKHHK3X6A",
+        "name": "Kitkat 45g",
+        "price": "2.29"
+    },
+    "crunchie-44g": {
+        "clover_id": "HV4CPBBG56TEW",
+        "name": "Crunchie 44g",
+        "price": "2.29"
+    },
+    "crispy-crunch-48g": {
+        "clover_id": "M6BVCPVWM112J",
+        "name": "Crispy Crunch 48g",
+        "price": "2.29"
+    },
+    "coffee-crisp-50g": {
+        "clover_id": "MNVZANEY51ZSR",
+        "name": "Coffee Crisp 50g",
+        "price": "2.29"
+    },
+    "caramilk-50g": {
+        "clover_id": "E2BJ3F1BF2QGA",
+        "name": "Caramilk 50g",
+        "price": "2.29"
+    },
+    "aero-42g": {
+        "clover_id": "7Q619FSFZJ9QR",
+        "name": "Aero 42g",
+        "price": "2.29"
+    },
+    "jolly-rancher-gummie-sour": {
+        "clover_id": "5DSY6S63M5X9R",
+        "name": "Jolly Rancher Gummie Sour",
+        "price": "3.99"
+    },
+    "jolly-rancher-gummies": {
+        "clover_id": "8W32PB21D1PWM",
+        "name": "Jolly Rancher Gummies",
+        "price": "3.99"
+    },
+    "jolly-rancher-182g": {
+        "clover_id": "YS52WT1NMS2Y8",
+        "name": "Jolly Rancher 182g",
+        "price": "3.99"
+    },
+    "redbull-zero-355-ml": {
+        "clover_id": "ZJERJSD9Y1818",
+        "name": "Redbull Zero 355 Ml",
+        "price": "4.99"
+    },
+    "redbull-iced-vanilla-berry": {
+        "clover_id": "6Z2340JYNAV8A",
+        "name": "Redbull Iced Vanilla Berry",
+        "price": "3.99"
+    },
+    "redbull-zero-250ml": {
+        "clover_id": "ZZXXV75AE4QR2",
+        "name": "Redbull Zero 250ml",
+        "price": "3.99"
+    },
+    "mountain-dew-710-ml": {
+        "clover_id": "RMZTZFTT7AD4G",
+        "name": "Mountain Dew 710 Ml",
+        "price": "2.79"
+    },
+    "bubly-peach": {
+        "clover_id": "GHZA1GG43FHQ6",
+        "name": "Bubly Peach",
+        "price": "1.99"
+    },
+    "bubly-lime": {
+        "clover_id": "JFZ0QBY06MDJ4",
+        "name": "Bubly Lime",
+        "price": "1.99"
+    },
+    "bubly-blueberry-pomegranate": {
+        "clover_id": "M31QAAQSXXRRG",
+        "name": "Bubly Blueberry Pomegranate",
+        "price": "1.99"
+    },
+    "bubly-raspberry": {
+        "clover_id": "NT6YEF7XZ58K6",
+        "name": "Bubly Raspberry",
+        "price": "1.99"
+    },
+    "bubly-grapefruit": {
+        "clover_id": "11ES8EJASF7WM",
+        "name": "Bubly Grapefruit",
+        "price": "1.99"
+    },
+    "bubly-cherry": {
+        "clover_id": "V941JS48053D0",
+        "name": "Bubly Cherry",
+        "price": "1.99"
+    },
+    "bubly-blackberry": {
+        "clover_id": "ZKV6JG6BWZ0P4",
+        "name": "Bubly Blackberry",
+        "price": "1.99"
+    },
+    "bubly-mango": {
+        "clover_id": "MDJ4VZMX15BZ4",
+        "name": "Bubly Mango",
+        "price": "1.99"
+    },
+    "camel-select-ks-25": {
+        "clover_id": "QQ2HWZWKCX2TJ",
+        "name": "Camel Select Ks 25",
+        "price": "18.94"
+    },
+    "ocb-premium": {
+        "clover_id": "0QPDWETJV4D2G",
+        "name": "Ocb Premium",
+        "price": "3.99"
+    },
+    "ocb-sliver-paper": {
+        "clover_id": "JJB4CHCP9RRQW",
+        "name": "Ocb Sliver Paper",
+        "price": "1.99"
+    },
+    "coca-cola-zero-710ml": {
+        "clover_id": "QV8JBPT9F2D9T",
+        "name": "Coca Cola Zero 710ml",
+        "price": "2.79"
+    },
+    "john-player-rich-20-rs": {
+        "clover_id": "W3VK5E9EVXZM8",
+        "name": "John Player Rich 20 RS",
+        "price": "15.31"
+    },
+    "electric-8": {
+        "clover_id": "WG5ZDC63CA0DJ",
+        "name": "Electric 8",
+        "price": "5.00"
+    },
+    "explosion": {
+        "clover_id": "N2DG3EXK61KJR",
+        "name": "Explosion",
+        "price": "10.00"
+    },
+    "mega-360-million": {
+        "clover_id": "J9G2AMK7QEQGY",
+        "name": "Mega 360 Million",
+        "price": "10.00"
+    },
+    "pepero-crunchy": {
+        "clover_id": "RAFYVRGCCVW70",
+        "name": "Pepero Crunchy",
+        "price": "1.99"
+    },
+    "pepero-almond": {
+        "clover_id": "B9NT32Y1TZ33R",
+        "name": "Pepero Almond",
+        "price": "1.99"
+    },
+    "pepero-strawberry": {
+        "clover_id": "2XPZNFD72H4TY",
+        "name": "Pepero Strawberry",
+        "price": "1.99"
+    },
+    "5-wintermint": {
+        "clover_id": "0MBZTX3Q4BTVR",
+        "name": "5 Wintermint",
+        "price": "3.29"
+    },
+    "excel-bubblemint": {
+        "clover_id": "YY1CK7REB07SC",
+        "name": "Excel Bubblemint",
+        "price": "2.99"
+    },
+    "alani-lime-slush": {
+        "clover_id": "8E3WPFHJHXWET",
+        "name": "Alani Lime Slush",
+        "price": "3.29"
+    },
+    "alani-orange-kiss": {
+        "clover_id": "3N4DATJYJME3W",
+        "name": "Alani Orange Kiss",
+        "price": "3.29"
+    },
+    "sprite-lemon-lime": {
+        "clover_id": "JKX01P3CY56SR",
+        "name": "Sprite Lemon Lime",
+        "price": "1.99"
+    },
+    "next-p-m-special-ks-20": {
+        "clover_id": "Q31WTCC6A3GXC",
+        "name": "Next P M Special Ks 20",
+        "price": "15.38"
+    },
+    "doritos-cool-ranch": {
+        "clover_id": "TFS4P1MQBJA70",
+        "name": "Doritos Cool Ranch",
+        "price": "2.49"
+    },
+    "family-combo-2-16-pizzas-16-garlic-fingers-2l-pop-2-dips": {
+        "clover_id": "V0W60AQ8A2R0A",
+        "name": "Family Combo 2\u00d716'' Pizzas +16''Garlic Fingers + 2L Pop + 2 Dips",
+        "price": "59.99"
+    },
+    "3-16-pizza-16-garlic-fingers": {
+        "clover_id": "ZZV5D7XN2M86A",
+        "name": "3.  16'' Pizza + 16''Garlic Fingers",
+        "price": "35.99"
+    },
+    "10-2-foot-long-pizzas-710ml-pop": {
+        "clover_id": "6VED3H7SV6W1T",
+        "name": "10.  2 Foot Long Pizzas + 710ml Pop",
+        "price": "20.99"
+    },
+    "1-16-pizza-12-garlic-fingers-2l-pop": {
+        "clover_id": "SAHQDFPV0CW9E",
+        "name": "1.   16'' Pizza + 12'' Garlic Fingers + 2L Pop",
+        "price": "36.99"
+    },
+    "sprite-zero": {
+        "clover_id": "J2WEXN1W2EXBR",
+        "name": "Sprite Zero",
+        "price": "1.99"
+    },
+    "strawberry-cheesecake": {
+        "clover_id": "9RYCK3DWSQ4RT",
+        "name": "Strawberry Cheesecake",
+        "price": "3.99"
+    },
+    "chocolate-cheesecake": {
+        "clover_id": "DRQY9JD0XDKQP",
+        "name": "Chocolate Cheesecake",
+        "price": "3.99"
+    },
+    "caramel-cheesecake": {
+        "clover_id": "XNTV80Z029EMG",
+        "name": "Caramel Cheesecake",
+        "price": "3.99"
+    },
+    "chicken-nuggets-10-pcs": {
+        "clover_id": "Y8V7T7D653DGG",
+        "name": "Chicken Nuggets 10 Pcs",
+        "price": "11.99"
+    },
+    "sunday-snack-down": {
+        "clover_id": "CB5JZ3MFDVACE",
+        "name": "Sunday Snack Down",
+        "price": "14.99"
+    },
+    "feasty-friday": {
+        "clover_id": "1Q7RE4NWVSASW",
+        "name": "Feasty Friday",
+        "price": "34.99"
+    },
+    "greek-salad": {
+        "clover_id": "MTFVF4PRY5ENY",
+        "name": "Greek Salad",
+        "price": "11.99"
+    },
+    "garden-salad": {
+        "clover_id": "XZ5MTYMHM9MHM",
+        "name": "Garden Salad",
+        "price": "11.99"
+    },
+    "caesar-salad-2": {
+        "clover_id": "42N97BZACDJR2",
+        "name": "Caesar Salad -2",
+        "price": "11.99"
+    },
+    "hot-donair-wrap-1": {
+        "clover_id": "TRTRX79VQT59Y",
+        "name": "Hot Donair Wrap -1",
+        "price": "8.99"
+    },
+    "dumplings-1": {
+        "clover_id": "AFQDFYKA94VV6",
+        "name": "Dumplings -1",
+        "price": "10.99"
+    },
+    "nachos-small": {
+        "clover_id": "FDNNE2GSZWQ5E",
+        "name": "Nachos Small",
+        "price": "8.99"
+    },
+    "jalapeno-garlic-fingers": {
+        "clover_id": "TN7D5GVQVWR06",
+        "name": "Jalapeno Garlic Fingers",
+        "price": "9.99"
+    },
+    "bacon-lovers-garlic-fingers-halal-": {
+        "clover_id": "X4VS5EJBH7A7Y",
+        "name": "Bacon Lovers Garlic Fingers (Halal)",
+        "price": "9.99"
+    },
+    "cheese-lovers-garlic-fingers": {
+        "clover_id": "2518CFBT5CDCJ",
+        "name": "Cheese Lovers Garlic Fingers",
+        "price": "10.99"
+    },
+    "pizza-sub-halal-2": {
+        "clover_id": "D6PR0B577CWJP",
+        "name": "Pizza Sub (Halal) -2",
+        "price": "9.99"
+    },
+    "donair-sub-halal-2": {
+        "clover_id": "DEAKE3AC39S8W",
+        "name": "Donair Sub (Halal) -2",
+        "price": "9.99"
+    },
+    "chicken-caesar-sub-halal-1": {
+        "clover_id": "PQH83KW18PSB8",
+        "name": "Chicken Caesar Sub (Halal) -1",
+        "price": "9.99"
+    },
+    "butter-chicken-pizza": {
+        "clover_id": "87NY5SX0XSN7R",
+        "name": "Butter Chicken Pizza",
+        "price": "9.99"
+    },
+    "chipotle-chicken-pizza": {
+        "clover_id": "WR2JDSV3Q8XAW",
+        "name": "Chipotle Chicken Pizza",
+        "price": "9.99"
+    },
+    "chilli-chicken-pizza": {
+        "clover_id": "7ZNQ8E9FZWE3T",
+        "name": "Chilli Chicken Pizza",
+        "price": "9.99"
+    },
+    "tandoori-chicken-pizza": {
+        "clover_id": "WNPXQX21N81Q6",
+        "name": "Tandoori Chicken Pizza",
+        "price": "9.99"
+    },
+    "chicken-tikka-pizza": {
+        "clover_id": "P5QKW4FDXFCYT",
+        "name": "Chicken Tikka Pizza",
+        "price": "9.99"
+    },
+    "simply-paneer-pizza": {
+        "clover_id": "JMPHBSHH53FBW",
+        "name": "Simply Paneer Pizza",
+        "price": "9.99"
+    },
+    "chilli-paneer-pizza": {
+        "clover_id": "W284AKDZ8768T",
+        "name": "Chilli Paneer Pizza",
+        "price": "9.99"
+    },
+    "tandoori-paneer-pizza": {
+        "clover_id": "YHKD4EK5723R0",
+        "name": "Tandoori Paneer Pizza",
+        "price": "9.99"
+    },
+    "paneer-tikka-pizza": {
+        "clover_id": "TR6FKKD98CHAP",
+        "name": "Paneer Tikka Pizza",
+        "price": "9.99"
+    },
+    "greek-veggie-pizza": {
+        "clover_id": "7GS9E4160MP3W",
+        "name": "Greek Veggie Pizza",
+        "price": "9.99"
+    },
+    "donair-pizza": {
+        "clover_id": "WAY3W9VN14EW8",
+        "name": "Donair Pizza",
+        "price": "9.99"
+    },
+    "meat-lovers": {
+        "clover_id": "PQG434FXP9CJ2",
+        "name": "Meat Lovers",
+        "price": "9.99"
+    },
+    "canadian-classic-pizza": {
+        "clover_id": "AR65Y05ENP5HG",
+        "name": "Canadian Classic Pizza",
+        "price": "9.99"
+    },
+    "veggie-lovers-pizza": {
+        "clover_id": "7VX9SD45ZAT1W",
+        "name": "Veggie Lovers Pizza",
+        "price": "8.99"
+    },
+    "chicken-nuggets-6-pcs": {
+        "clover_id": "D7FVCS3BD57PE",
+        "name": "Chicken Nuggets 6 Pcs",
+        "price": "6.99"
+    },
+    "original-garlic-fingers": {
+        "clover_id": "G0W24WE3BCH5Y",
+        "name": "Original Garlic Fingers",
+        "price": "8.99"
+    },
+    "mediterranean-veggie-sub-1": {
+        "clover_id": "YZ8T5PVJFS7CR",
+        "name": "Mediterranean Veggie Sub -1",
+        "price": "8.99"
+    },
+    "chicken-wings-20-pc": {
+        "clover_id": "F9XZ38XXRRG36",
+        "name": "Chicken Wings 20 Pc",
+        "price": "25.99"
+    },
+    "momo-s-1": {
+        "clover_id": "0TG769ZQBEQ34",
+        "name": "Momo's -1",
+        "price": "10.99"
+    },
+    "classic-donair-wrap-1": {
+        "clover_id": "DY8XH6JB229NG",
+        "name": "Classic Donair Wrap -1",
+        "price": "8.99"
+    },
+    "strawberry": {
+        "clover_id": "8H9H0T1NFGAEY",
+        "name": "Strawberry",
+        "price": "0.00"
+    },
+    "caramel": {
+        "clover_id": "7YG2HHEXKDRXC",
+        "name": "Caramel",
+        "price": "0.00"
+    },
+    "cheesecake": {
+        "clover_id": "SN7DPHTDE593A",
+        "name": "Cheesecake",
+        "price": "3.99"
+    },
+    "italian": {
+        "clover_id": "MBQDN7S8HJ1C6",
+        "name": "Italian",
+        "price": "1.99"
+    },
+    "kinder-suprise-egg": {
+        "clover_id": "C5299H89FWS5C",
+        "name": "Kinder Suprise Egg",
+        "price": "1.99"
+    },
+    "dubai-chocolate-cup": {
+        "clover_id": "TBMFMZ9KJ5G86",
+        "name": "Dubai Chocolate Cup",
+        "price": "3.99"
+    },
+    "zig-zag-kutcorners": {
+        "clover_id": "45D49BEK0RE0E",
+        "name": "Zig Zag Kutcorners",
+        "price": "4.15"
+    },
+    "zig-zag-wetproof": {
+        "clover_id": "GRPY9Y3ENTF3P",
+        "name": "Zig Zag Wetproof",
+        "price": "4.15"
+    },
+    "canadian-classic-select-rs-20": {
+        "clover_id": "HRTKYTGT1AMQ6",
+        "name": "Canadian Classic Select RS 20",
+        "price": "17.75"
+    },
+    "eggs": {
+        "clover_id": "HPEP5CZNRR2X4",
+        "name": "Eggs",
+        "price": "4.99"
+    },
+    "oh-henry": {
+        "clover_id": "6EWD5HMX0F7FT",
+        "name": "Oh Henry",
+        "price": "2.29"
+    },
+    "dubai-chocoberry": {
+        "clover_id": "6EH703BA0PAMT",
+        "name": "Dubai Chocoberry",
+        "price": "13.99"
+    },
+    "strawberry-chocoberry": {
+        "clover_id": "1Q9822SGKWMC6",
+        "name": "Strawberry Chocoberry",
+        "price": "13.99"
+    },
+    "celsius-kiwi-guava": {
+        "clover_id": "7P27A0AXAXK4R",
+        "name": "Celsius Kiwi Guava",
+        "price": "3.99"
+    },
+    "celsius-orange": {
+        "clover_id": "TATQDKDFQPQZP",
+        "name": "Celsius Orange",
+        "price": "3.99"
+    },
+    "pepsi-cola-cream-soda-591ml": {
+        "clover_id": "NSN83A77A25CP",
+        "name": "Pepsi Cola Cream Soda 591ml",
+        "price": "3.79"
+    },
+    "pepsi-cola": {
+        "clover_id": "88ZDNWTXHKXX6",
+        "name": "Pepsi Cola",
+        "price": "1.99"
+    },
+    "farmers-2l": {
+        "clover_id": "87V55A91QCWCM",
+        "name": "Farmers 2l",
+        "price": "5.99"
+    },
+    "strawberry-ice-cream": {
+        "clover_id": "4C8BDANQ61ZT2",
+        "name": "Strawberry Ice cream",
+        "price": "4.59"
+    },
+    "peach-filling-ice-cream": {
+        "clover_id": "SPNH9H5R2TF3R",
+        "name": "Peach Filling Ice Cream",
+        "price": "4.59"
+    },
+    "frutee-mango": {
+        "clover_id": "NR35DSSKGV1QM",
+        "name": "Frutee Mango",
+        "price": "4.59"
+    },
+    "zig-zag-ultra-thin": {
+        "clover_id": "CF0N05B34MSKM",
+        "name": "Zig Zag Ultra Thin",
+        "price": "4.15"
+    },
+    "10-bong": {
+        "clover_id": "698SEX0WPSYZM",
+        "name": "10\" Bong",
+        "price": "29.99"
+    },
+    "big-bong": {
+        "clover_id": "PT8MGPV3HHCA0",
+        "name": "Big Bong",
+        "price": "59.99"
+    },
+    "tray": {
+        "clover_id": "FXCV7X99R2X1E",
+        "name": "Tray",
+        "price": "9.99"
+    },
+    "gold-grinder": {
+        "clover_id": "B891SKEQ2SRPE",
+        "name": "Gold Grinder",
+        "price": "15.99"
+    },
+    "metal-grinder": {
+        "clover_id": "51MJJQHBWA17E",
+        "name": "Metal Grinder",
+        "price": "14.99"
+    },
+    "glass-pipe": {
+        "clover_id": "TQGDG3ABTJY5G",
+        "name": "Glass Pipe",
+        "price": "7.99"
+    },
+    "unicorn-water-bong": {
+        "clover_id": "S3QTXVVMVM8XC",
+        "name": "Unicorn Water Bong",
+        "price": "24.99"
+    },
+    "palm-cone-1-2g": {
+        "clover_id": "VVAKWFV8GZ9DM",
+        "name": "Palm Cone 1\/2g",
+        "price": "4.49"
+    },
+    "palm-cones-1g": {
+        "clover_id": "95TZZCHXZDNNG",
+        "name": "Palm Cones 1g",
+        "price": "4.49"
+    },
+    "rockstar-kiwi-strawberry": {
+        "clover_id": "M5B83ZC66Z894",
+        "name": "Rockstar Kiwi Strawberry",
+        "price": "3.99"
+    },
+    "monster-ultra-blue-hawaiian": {
+        "clover_id": "0N0BCB339CKGP",
+        "name": "Monster Ultra Blue Hawaiian",
+        "price": "3.99"
+    },
+    "celsius-blue-razz-lemonade": {
+        "clover_id": "W96XANEDPX6CP",
+        "name": "Celsius Blue Razz Lemonade",
+        "price": "3.99"
+    },
+    "celsius-watermelon-lemonade": {
+        "clover_id": "3RC2JNCT09190",
+        "name": "Celsius Watermelon Lemonade",
+        "price": "3.99"
+    },
+    "redbull-pink-355ml": {
+        "clover_id": "4NV61BR7TKJNP",
+        "name": "Redbull Pink 355mL",
+        "price": "4.99"
+    },
+    "redbull-grapefruit": {
+        "clover_id": "7VGQS7AKP8DXW",
+        "name": "Redbull Grapefruit",
+        "price": "3.99"
+    },
+    "redbull-pink-250ml": {
+        "clover_id": "8AGK6XJMR7AAT",
+        "name": "Redbull Pink 250mL",
+        "price": "3.99"
+    },
+    "oasis-orange": {
+        "clover_id": "NCNT9YRPMRFEC",
+        "name": "Oasis Orange",
+        "price": "1.99"
+    },
+    "lucky-fortune": {
+        "clover_id": "S19M16ZP41NHA",
+        "name": "Lucky Fortune",
+        "price": "5.00"
+    },
+    "slice-710-pop": {
+        "clover_id": "XSYNPX9QRVSBG",
+        "name": "Slice 710 Pop",
+        "price": "7.02"
+    },
+    "slice-energy-drink": {
+        "clover_id": "DTY6D0NWJYAAM",
+        "name": "Slice Energy Drink",
+        "price": "8.00"
+    },
+    "fruit-explosion": {
+        "clover_id": "RDMQKNSJXT68Y",
+        "name": "Fruit Explosion",
+        "price": "5.00"
+    },
+    "pepsi-zero-sugar": {
+        "clover_id": "43PPZ0CVKNTB0",
+        "name": "Pepsi Zero Sugar",
+        "price": "3.99"
+    },
+    "fanta-orange-2-l": {
+        "clover_id": "1381CCQF01K0R",
+        "name": "Fanta Orange 2 L",
+        "price": "3.99"
+    },
+    "crush-soda-2-l": {
+        "clover_id": "B0769GBKJ26JE",
+        "name": "Crush Soda 2 L",
+        "price": "3.99"
+    },
+    "penguin-glass-bong-8-": {
+        "clover_id": "DMT0WK284B6Q0",
+        "name": "Penguin Glass Bong 8\"",
+        "price": "20.99"
+    },
+    "type-c-phone-cable": {
+        "clover_id": "F69YF0FVZT4J8",
+        "name": "Type C Phone Cable",
+        "price": "5.99"
+    },
+    "bong-yoda": {
+        "clover_id": "RD4E13CAGDB6A",
+        "name": "Bong Yoda",
+        "price": "14.99"
+    },
+    "water-pipe-bear-bong": {
+        "clover_id": "VSKS0A1JBEJHP",
+        "name": "Water Pipe Bear Bong",
+        "price": "24.99"
+    },
+    "clipper-lighter-small": {
+        "clover_id": "RJDSTR3GG9J10",
+        "name": "Clipper Lighter Small",
+        "price": "2.15"
+    },
+    "zig-zag-slow-burning": {
+        "clover_id": "WSATS30AF20RE",
+        "name": "Zig Zag Slow Burning",
+        "price": "4.15"
+    },
+    "canadian-classic-select-ks-20": {
+        "clover_id": "9JQ2TGQGG2WC8",
+        "name": "Canadian Classic Select Ks 20",
+        "price": "17.13"
+    },
+    "rockstar-watermelon": {
+        "clover_id": "CEWXQQCQ37MTC",
+        "name": "Rockstar Watermelon",
+        "price": "3.99"
+    },
+    "mini-eggs-33g": {
+        "clover_id": "GEKZJ3672WWK6",
+        "name": "Mini Eggs 33g",
+        "price": "1.99"
+    },
+    "monopoly-2": {
+        "clover_id": "MNZV7MY4X3828",
+        "name": "Monopoly 2",
+        "price": "2.00"
+    },
+    "monopoly-5-": {
+        "clover_id": "225YXX9ZBNKZE",
+        "name": "Monopoly 5$",
+        "price": "5.00"
+    },
+    "flaming-7": {
+        "clover_id": "ZPX7DY5XMNT0M",
+        "name": "Flaming 7",
+        "price": "1.00"
+    },
+    "xtreme-multiplier": {
+        "clover_id": "DAS94E0WX5VQW",
+        "name": "Xtreme Multiplier",
+        "price": "5.00"
+    },
+    "rockstar-mango-strawberry": {
+        "clover_id": "8FGTTM7J9XV7A",
+        "name": "Rockstar Mango Strawberry",
+        "price": "3.99"
+    },
+    "rockstar-blueberry-blitz": {
+        "clover_id": "P5KMYR90P8XKY",
+        "name": "Rockstar Blueberry Blitz",
+        "price": "3.99"
+    },
+    "rockstar-silver-ice": {
+        "clover_id": "PPXSKEB4WJTS4",
+        "name": "Rockstar Silver Ice",
+        "price": "3.99"
+    },
+    "vaping-device-kit": {
+        "clover_id": "QXFEKD7GY6ZSM",
+        "name": "Vaping Device Kit",
+        "price": "10.00"
+    },
+    "reeses-big-cup-chocolate-lava": {
+        "clover_id": "7E480FWX0C1Z0",
+        "name": "Reeses Big Cup Chocolate Lava",
+        "price": "2.99"
+    },
+    "reeses-big-cup-caramel": {
+        "clover_id": "09H0JNJXVBZFY",
+        "name": "Reeses Big Cup Caramel",
+        "price": "2.99"
+    },
+    "sour-patch-kids-strawberry-watermelon-glowups": {
+        "clover_id": "S2HWSFPZ34CRT",
+        "name": "Sour Patch Kids Strawberry Watermelon Glowups",
+        "price": "3.99"
+    },
+    "maynards-fuzzy-peach": {
+        "clover_id": "AH26VXD824MTM",
+        "name": "Maynards Fuzzy Peach",
+        "price": "3.99"
+    },
+    "rehab-monster-wild-berry-tea": {
+        "clover_id": "H4R1GDYG2KDMG",
+        "name": "Rehab Monster Wild Berry Tea",
+        "price": "3.99"
+    },
+    "diet-mug-root-beer": {
+        "clover_id": "DVEWBYRV4M7QE",
+        "name": "Diet Mug Root Beer",
+        "price": "1.99"
+    },
+    "dr-pepper-zero-2l": {
+        "clover_id": "AGR5SM0BG8FZA",
+        "name": "Dr Pepper Zero 2L",
+        "price": "3.99"
+    },
+    "new-year-deal": {
+        "clover_id": "A9JE20QNX2CWC",
+        "name": "New Year Deal",
+        "price": "25.99"
+    },
+    "large": {
+        "clover_id": "HSQSEVH8CQRWT",
+        "name": "Large",
+        "price": "18.99"
+    },
+    "regular": {
+        "clover_id": "PNP2Y2DPRKX8C",
+        "name": "Regular",
+        "price": "8.99"
+    },
+    "monster-ultra-vice-guava": {
+        "clover_id": "48CZKAV2XN01W",
+        "name": "Monster Ultra Vice Guava",
+        "price": "3.99"
+    },
+    "zpure-berry-mix": {
+        "clover_id": "ASRB1NWJWWCQ6",
+        "name": "Zpure Berry Mix",
+        "price": "16.00"
+    },
+    "zpure-strawberry-watermelon": {
+        "clover_id": "SZNC8FT9E5GTC",
+        "name": "Zpure Strawberry Watermelon",
+        "price": "16.00"
+    },
+    "zpure-mango-peach": {
+        "clover_id": "YNMRWDFEMR1SY",
+        "name": "Zpure Mango Peach",
+        "price": "16.00"
+    },
+    "zpure-sour-berries": {
+        "clover_id": "1FR6RHC2G8KN4",
+        "name": "Zpure Sour Berries",
+        "price": "16.00"
+    }
+}

@@ -1,0 +1,81 @@
+{
+    "number": "230DS6",
+    "clover_id": "VJ06B17230DS6",
+    "type": "delivery",
+    "status": "placed",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-06-30T00:36:23+00:00",
+            "note": "Order placed and paid"
+        }
+    ],
+    "customer": {
+        "name": "Khurram Aziz",
+        "phone": "(902) 989-3475",
+        "email": "khurram_aziz@hotmail.com",
+        "address": "6050 University Ave.",
+        "city": "Halifax",
+        "postal": "B3H 4R2"
+    },
+    "items": [
+        {
+            "name": "Family Special Combo - 2*16\u201d Pizza + 16\u201d Garlic Fingers + 2L pop + 2 Dips",
+            "quantity": 1,
+            "total": 5999,
+            "modifiers": [
+                {
+                    "group_id": "WZ0CFAW9G4AQ2",
+                    "group_name": "Choice of 2x Dip Sauce",
+                    "id": "D9WS7KXN47VTR",
+                    "name": "Honey Garlic",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "PKQETGGGEFB9R",
+                    "group_name": "Your Choice of 2x Pizza",
+                    "id": "RF6H3A0ANSAEG",
+                    "name": "Greek veggie pizza",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "PKQETGGGEFB9R",
+                    "group_name": "Your Choice of 2x Pizza",
+                    "id": "PQ4H4R6VJ2MA2",
+                    "name": "Meat lovers",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "8HNAMDJTEQSAJ",
+                    "group_name": "Your Choice of Garlic Fingers",
+                    "id": "F81Q39Y25APZR",
+                    "name": "Bacon Lovers Garlic Fingers (Halal)",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "5W02AZJRENNWA",
+                    "group_name": "Choose 2L Drink",
+                    "id": "96WY4NK912844",
+                    "name": "Coca Cola Zero Sugar",
+                    "price_cents": 0
+                }
+            ]
+        }
+    ],
+    "subtotal": "59.99",
+    "tax": "8.40",
+    "delivery_fee": "3.99",
+    "tip": "9.00",
+    "total": "81.38",
+    "payment": {
+        "status": "paid",
+        "last4": "6309",
+        "brand": "MC"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=230DS6",
+    "uber_delivery": null,
+    "placed_at": "2026-06-30T00:36:23+00:00",
+    "updated_at": "2026-06-30T00:36:23+00:00",
+    "estimated_time": "Scheduled for 2026-06-30 11:45 (Halifax)",
+    "scheduled_for": "2026-06-30 11:45 (Halifax)"
+}

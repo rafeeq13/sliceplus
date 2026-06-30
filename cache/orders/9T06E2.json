@@ -1,0 +1,137 @@
+{
+    "number": "9T06E2",
+    "clover_id": "VCXPZ3B9T06E2",
+    "type": "pickup",
+    "status": "picked_up",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-05-29T22:30:14+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-05-29T22:42:45+00:00",
+            "note": "Preparing (auto)"
+        },
+        {
+            "status": "ready_for_pickup",
+            "time": "2026-05-29T22:45:45+00:00",
+            "note": "Ready for pickup (auto)"
+        },
+        {
+            "status": "picked_up",
+            "time": "2026-05-29T23:23:56+00:00",
+            "note": "Picked up (auto)"
+        }
+    ],
+    "customer": {
+        "name": "Eric Scobey",
+        "phone": "902 590-2713",
+        "email": "novascotiaburner@gmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Feasty Friday",
+            "quantity": 1,
+            "total": 3499,
+            "modifiers": [
+                {
+                    "group_id": "FS4ZKT14634HA",
+                    "group_name": "Choice of Pizza Topping",
+                    "id": "XB0E1PWS55ACE",
+                    "name": "Salami",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "FS4ZKT14634HA",
+                    "group_name": "Choice of Pizza Topping",
+                    "id": "444HB3199EZD2",
+                    "name": "Italian Sausage",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "FS4ZKT14634HA",
+                    "group_name": "Choice of Pizza Topping",
+                    "id": "NVSBTSD12SV0C",
+                    "name": "Ground Beef",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "VXWB1S72758TR",
+                    "group_name": "Feast Friday",
+                    "id": "67WSGPHHCR4S2",
+                    "name": "XL (3 TOPPINGS)",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "VXWB1S72758TR",
+                    "group_name": "Feast Friday",
+                    "id": "HKR58BSXX0GHC",
+                    "name": "10x WINGS",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "VXWB1S72758TR",
+                    "group_name": "Feast Friday",
+                    "id": "2PXN81PCDT5C6",
+                    "name": "POTATO  WEDGES (70Z)",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "VXWB1S72758TR",
+                    "group_name": "Feast Friday",
+                    "id": "9N8NJNSNVBADR",
+                    "name": "2L POP",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "VXWB1S72758TR",
+                    "group_name": "Feast Friday",
+                    "id": "PH2EJDGP9Q606",
+                    "name": "2 DIP",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "TCRNS3SBRGESJ",
+                    "group_name": "Choice of 10x Wings Flavor",
+                    "id": "89ZVFAG0W60PT",
+                    "name": "Mild BBQ",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "5HFB8AJE2NJA0",
+                    "group_name": "Choice of 2L Drink",
+                    "id": "SP8166BS27CDR",
+                    "name": "Mountain Dew",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "F70JKRDJTN4RP",
+                    "group_name": "Choice of Dip Sauce",
+                    "id": "EC2EXF2P970HC",
+                    "name": "Sweet and Sour Sauce",
+                    "price_cents": 0
+                }
+            ]
+        }
+    ],
+    "subtotal": "34.99",
+    "tax": "4.90",
+    "delivery_fee": "0.00",
+    "tip": "0.00",
+    "total": "39.89",
+    "payment": {
+        "status": "paid",
+        "last4": "9000",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=9T06E2",
+    "uber_delivery": null,
+    "placed_at": "2026-05-29T22:30:14+00:00",
+    "updated_at": "2026-05-29T23:23:56+00:00",
+    "estimated_time": "Picked up!"
+}

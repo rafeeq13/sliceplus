@@ -1,0 +1,52 @@
+{
+    "number": "NK42N8",
+    "clover_id": "779RQ6SNK42N8",
+    "type": "pickup",
+    "status": "placed",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-06-23T20:06:03+00:00",
+            "note": "Order placed and paid"
+        }
+    ],
+    "customer": {
+        "name": "Kelsey Day-Graham",
+        "phone": "9024106483",
+        "email": "kelsey.day.graham123@gmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Pepperoni Pizza (Halal)",
+            "quantity": 1,
+            "total": 1999,
+            "modifiers": [
+                {
+                    "group_id": "EEF5N1AZPQCDE",
+                    "group_name": "Choice Of Size Pepperoni",
+                    "id": "2S6Y3BT94ECER",
+                    "name": "Large",
+                    "price_cents": 1100
+                }
+            ]
+        }
+    ],
+    "subtotal": "19.99",
+    "tax": "2.80",
+    "delivery_fee": "0.00",
+    "tip": "3.60",
+    "total": "26.39",
+    "payment": {
+        "status": "paid",
+        "last4": "5624",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=NK42N8",
+    "uber_delivery": null,
+    "placed_at": "2026-06-23T20:06:03+00:00",
+    "updated_at": "2026-06-23T20:06:03+00:00",
+    "estimated_time": "20-30 min"
+}

@@ -1,0 +1,134 @@
+{
+    "number": "36NDW4",
+    "clover_id": "9092HKZ36NDW4",
+    "type": "pickup",
+    "status": "picked_up",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-05-24T00:39:23+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "picked_up",
+            "time": "2026-05-24T06:27:44+00:00",
+            "note": "Picked up (auto)"
+        }
+    ],
+    "customer": {
+        "name": "Jacques Kirchhofer",
+        "phone": "9022666079",
+        "email": "jacqueskirchhofer777@live.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Pepperoni Pizza (Halal)",
+            "quantity": 1,
+            "total": 2348,
+            "modifiers": [
+                {
+                    "group_id": "RN9CXQ7XGZWQY",
+                    "group_name": "Choice of Size",
+                    "id": "ZXC7TZ6KMW034",
+                    "name": "XL 16Inch",
+                    "price_cents": 1000
+                },
+                {
+                    "group_id": "1EYHKK1AXK55R",
+                    "group_name": "Choose Base Topping",
+                    "id": "3CW86HJ315FC0",
+                    "name": "Pepperoni",
+                    "price_cents": 125
+                },
+                {
+                    "group_id": "1EYHKK1AXK55R",
+                    "group_name": "Choose Base Topping",
+                    "id": "0ZZ3RDY14DJ1R",
+                    "name": "Bacon",
+                    "price_cents": 125
+                },
+                {
+                    "group_id": "Z1KHRWDSM7T64",
+                    "group_name": "Choose Premium Topping",
+                    "id": "P074GK9T4NYZM",
+                    "name": "Mozzarella Cheese",
+                    "price_cents": 199
+                }
+            ]
+        },
+        {
+            "name": "Build Your Own Pizza",
+            "quantity": 1,
+            "total": 2273,
+            "modifiers": [
+                {
+                    "group_id": "0EER94D3M9FGY",
+                    "group_name": "Build Your Own Pizza Size",
+                    "id": "Y29R434RZTRVW",
+                    "name": "Xl (16 Inch)",
+                    "price_cents": 200
+                },
+                {
+                    "group_id": "1EYHKK1AXK55R",
+                    "group_name": "Choose Base Topping",
+                    "id": "1BPHFMKGMMJNA",
+                    "name": "Red Onion",
+                    "price_cents": 125
+                },
+                {
+                    "group_id": "1EYHKK1AXK55R",
+                    "group_name": "Choose Base Topping",
+                    "id": "3CW86HJ315FC0",
+                    "name": "Pepperoni",
+                    "price_cents": 125
+                },
+                {
+                    "group_id": "1EYHKK1AXK55R",
+                    "group_name": "Choose Base Topping",
+                    "id": "0ZZ3RDY14DJ1R",
+                    "name": "Bacon",
+                    "price_cents": 125
+                },
+                {
+                    "group_id": "Z1KHRWDSM7T64",
+                    "group_name": "Choose Premium Topping",
+                    "id": "P074GK9T4NYZM",
+                    "name": "Mozzarella Cheese",
+                    "price_cents": 199
+                }
+            ]
+        },
+        {
+            "name": "Dips",
+            "quantity": 4,
+            "total": 900,
+            "modifiers": [
+                {
+                    "group_id": "8J99WGZGQXTQJ",
+                    "group_name": "Dip Choice",
+                    "id": "AYWQ05EVZJCXE",
+                    "name": "Marinara",
+                    "price_cents": 225
+                }
+            ]
+        }
+    ],
+    "subtotal": "55.21",
+    "tax": "7.73",
+    "delivery_fee": "0.00",
+    "tip": "0.00",
+    "total": "62.94",
+    "payment": {
+        "status": "paid",
+        "last4": "2706",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=36NDW4",
+    "uber_delivery": null,
+    "placed_at": "2026-05-24T00:39:23+00:00",
+    "updated_at": "2026-05-24T06:27:44+00:00",
+    "estimated_time": "Picked up!"
+}

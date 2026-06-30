@@ -1,0 +1,106 @@
+{
+    "number": "2205WW",
+    "clover_id": "Q9SWMTT2205WW",
+    "type": "pickup",
+    "status": "picked_up",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-04-04T22:51:47+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "picked_up",
+            "time": "2026-04-04T23:49:31+00:00",
+            "note": "Picked up (auto)"
+        }
+    ],
+    "customer": {
+        "name": "Christine Tompkins",
+        "phone": "9024025616",
+        "email": "ctompki1@outlook.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Butter Chicken Pizza",
+            "quantity": 1,
+            "total": 999,
+            "modifiers": [
+                {
+                    "group_id": "6T6VBTTS4M65E",
+                    "group_name": "Choice of Pizza",
+                    "id": "ZGY7RV2FBS910",
+                    "name": "Foot Long Pizza",
+                    "price_cents": 0
+                }
+            ]
+        },
+        {
+            "name": "Works Pizza",
+            "quantity": 1,
+            "total": 999,
+            "modifiers": [
+                {
+                    "group_id": "4FHTDEBSK0YJA",
+                    "group_name": "Choice of Size",
+                    "id": "JADXJEWZR48A0",
+                    "name": "Foot Long Pizza",
+                    "price_cents": 0
+                }
+            ]
+        },
+        {
+            "name": "Original Garlic Fingers",
+            "quantity": 1,
+            "total": 1299,
+            "modifiers": [
+                {
+                    "group_id": "ZFKYR4XM77FQA",
+                    "group_name": "Garlic Fingers Size",
+                    "id": "B927021RDC5FA",
+                    "name": "Medium 12Inch",
+                    "price_cents": 0
+                }
+            ]
+        },
+        {
+            "name": "Dips",
+            "quantity": 1,
+            "total": 450,
+            "modifiers": [
+                {
+                    "group_id": "8J99WGZGQXTQJ",
+                    "group_name": "Dip Choice",
+                    "id": "AYWQ05EVZJCXE",
+                    "name": "Marinara",
+                    "price_cents": 225
+                },
+                {
+                    "group_id": "8J99WGZGQXTQJ",
+                    "group_name": "Dip Choice",
+                    "id": "BZMQ00Y20WQAY",
+                    "name": "Creamy Garlic",
+                    "price_cents": 225
+                }
+            ]
+        }
+    ],
+    "subtotal": "37.47",
+    "tax": "5.25",
+    "delivery_fee": "0.00",
+    "tip": "4.00",
+    "total": "46.72",
+    "payment": {
+        "status": "paid",
+        "last4": "5209",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=2205WW",
+    "uber_delivery": null,
+    "placed_at": "2026-04-04T22:51:47+00:00",
+    "updated_at": "2026-04-04T23:49:31+00:00",
+    "estimated_time": "Picked up!"
+}

@@ -1,0 +1,85 @@
+{
+    "number": "0JGEH4",
+    "clover_id": "N5XMTGV0JGEH4",
+    "type": "delivery",
+    "status": "delivered",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-06-24T20:58:42+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "out_for_delivery",
+            "time": "2026-06-24T21:15:13+00:00",
+            "note": "Out for delivery (auto)"
+        },
+        {
+            "status": "delivered",
+            "time": "2026-06-24T21:36:36+00:00",
+            "note": "Delivered (auto)"
+        }
+    ],
+    "customer": {
+        "name": "Raelynn heath",
+        "phone": "9027593067",
+        "email": "rkh040@mun.ca",
+        "address": "6374 Liverpool St, 1",
+        "city": "Halifax",
+        "postal": "B3L 1Y2"
+    },
+    "items": [
+        {
+            "name": "12\u201d pizza + 12\u201d Garlic fingers",
+            "quantity": 1,
+            "total": 2999,
+            "modifiers": [
+                {
+                    "group_id": "7J21A9MBCRJMY",
+                    "group_name": "Your Choice of Pizza",
+                    "id": "FRDEFWN35VC0Y",
+                    "name": "Meat lovers",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "SHKBPSCBD9MEA",
+                    "group_name": "Your Choice of Garlic Fingers",
+                    "id": "KXQ7K6RZ2JEJ8",
+                    "name": "Original Garlic Fingers",
+                    "price_cents": 0
+                }
+            ]
+        },
+        {
+            "name": "Potato Wedges",
+            "quantity": 1,
+            "total": 499,
+            "modifiers": []
+        },
+        {
+            "name": "Nachos Large",
+            "quantity": 1,
+            "total": 1199,
+            "modifiers": []
+        }
+    ],
+    "subtotal": "46.97",
+    "tax": "6.58",
+    "delivery_fee": "7.99",
+    "tip": "8.45",
+    "total": "69.99",
+    "payment": {
+        "status": "paid",
+        "last4": "7010",
+        "brand": "AMEX"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=0JGEH4",
+    "uber_delivery": {
+        "status": "failed",
+        "error": "auth hold could not be placed, cannot proceed with delivery",
+        "time": "2026-06-24T20:58:47+00:00"
+    },
+    "placed_at": "2026-06-24T20:58:42+00:00",
+    "updated_at": "2026-06-24T21:36:36+00:00",
+    "estimated_time": "Delivered!"
+}

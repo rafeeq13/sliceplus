@@ -1,0 +1,53 @@
+{
+    "number": "YH6SFM",
+    "clover_id": "X3FKSDPYH6SFM",
+    "type": "pickup",
+    "status": "placed",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-05-22T13:42:02+00:00",
+            "note": "Order placed and paid"
+        }
+    ],
+    "customer": {
+        "name": "Paula cameron",
+        "phone": "9027899897",
+        "email": "pauls.s.cameron@gmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Any Medium 1 Topping Pizza",
+            "quantity": 1,
+            "total": 1599,
+            "modifiers": [
+                {
+                    "group_id": "AGZGCCRGYH4S4",
+                    "group_name": "Choice of Pizza Size",
+                    "id": "994SY98HRJQXW",
+                    "name": "XL",
+                    "price_cents": 200
+                }
+            ]
+        }
+    ],
+    "subtotal": "15.99",
+    "tax": "2.24",
+    "delivery_fee": "0.00",
+    "tip": "0.00",
+    "total": "18.23",
+    "payment": {
+        "status": "paid",
+        "last4": "5921",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=YH6SFM",
+    "uber_delivery": null,
+    "placed_at": "2026-05-22T13:42:02+00:00",
+    "updated_at": "2026-05-22T13:42:02+00:00",
+    "estimated_time": "Scheduled for 2026-05-22 11:30 (Halifax)",
+    "scheduled_for": "2026-05-22 11:30 (Halifax)"
+}

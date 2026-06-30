@@ -1,0 +1,133 @@
+{
+    "number": "VTP7CM",
+    "clover_id": "9WWS71HVTP7CM",
+    "type": "delivery",
+    "status": "delivered",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-05-24T21:06:39+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-05-24T21:06:43+00:00",
+            "note": "Uber Direct rider dispatched"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-05-24T21:19:42+00:00",
+            "note": "Uber webhook: Pickup"
+        },
+        {
+            "status": "out_for_delivery",
+            "time": "2026-05-24T21:41:30+00:00",
+            "note": "Uber webhook: Pickup complete"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-05-24T21:41:32+00:00",
+            "note": "Uber webhook: Pickup"
+        },
+        {
+            "status": "out_for_delivery",
+            "time": "2026-05-24T21:41:43+00:00",
+            "note": "Uber webhook: Dropoff"
+        },
+        {
+            "status": "delivered",
+            "time": "2026-05-24T21:57:32+00:00",
+            "note": "Uber webhook: Delivered"
+        }
+    ],
+    "customer": {
+        "name": "Adham abusalah",
+        "phone": "9024025684",
+        "email": "Adhamsahzzz@gmail.com",
+        "address": "1472 cathedral Lane, 401",
+        "city": "Halifax",
+        "postal": "B3H 4K8"
+    },
+    "items": [
+        {
+            "name": "Pepperoni Pizza (Halal)",
+            "quantity": 1,
+            "total": 1899,
+            "modifiers": [
+                {
+                    "group_id": "RN9CXQ7XGZWQY",
+                    "group_name": "Choice of Size",
+                    "id": "ZXC7TZ6KMW034",
+                    "name": "XL 16Inch",
+                    "price_cents": 1000
+                }
+            ]
+        },
+        {
+            "name": "Creamy Dip",
+            "quantity": 1,
+            "total": 150,
+            "modifiers": []
+        },
+        {
+            "name": "Ranch",
+            "quantity": 1,
+            "total": 150,
+            "modifiers": []
+        },
+        {
+            "name": "Chocolate Cheesecake",
+            "quantity": 1,
+            "total": 399,
+            "modifiers": []
+        },
+        {
+            "name": "2L Drink",
+            "quantity": 1,
+            "total": 499,
+            "modifiers": [
+                {
+                    "group_id": "3Y5XM3HAJECFE",
+                    "group_name": "2L Drink",
+                    "id": "ZR6MVYG9452P8",
+                    "name": "Coca Cola Zero Sugar 2l",
+                    "price_cents": 0
+                }
+            ]
+        },
+        {
+            "name": "Crispy Potato Wedges 7oz",
+            "quantity": 1,
+            "total": 499,
+            "modifiers": []
+        }
+    ],
+    "subtotal": "35.96",
+    "tax": "5.03",
+    "delivery_fee": "7.99",
+    "tip": "0.00",
+    "total": "48.98",
+    "payment": {
+        "status": "paid",
+        "last4": "6011",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=VTP7CM",
+    "uber_delivery": {
+        "id": "del_TLRbrxvAQWOkxlmG-sTdJQ",
+        "status": "delivered",
+        "tracking_url": "https:\/\/delivery.uber.com\/ca\/orders\/4cb45baf-1bc0-4163-a4c6-5986fac4dd25",
+        "pickup_eta": null,
+        "dropoff_eta": null,
+        "fee": 1139,
+        "courier": {
+            "name": "NILESH K.",
+            "phone": "+19027068601",
+            "vehicle": "bicycle"
+        },
+        "time": "2026-05-24T21:06:43+00:00"
+    },
+    "placed_at": "2026-05-24T21:06:39+00:00",
+    "updated_at": "2026-05-24T21:57:32+00:00",
+    "estimated_time": "30-45 min"
+}

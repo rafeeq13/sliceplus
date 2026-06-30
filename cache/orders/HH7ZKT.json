@@ -1,0 +1,53 @@
+{
+    "number": "HH7ZKT",
+    "clover_id": "ET978V0HH7ZKT",
+    "type": "delivery",
+    "status": "delivered",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-06-28T19:11:51+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "delivered",
+            "time": "2026-06-28T19:55:38+00:00",
+            "note": "Delivered (auto)"
+        }
+    ],
+    "customer": {
+        "name": "Dhanunjay",
+        "phone": "5199923467",
+        "email": "dhanunjay.mannava01@gmail.com",
+        "address": "6169 quinpool rd",
+        "city": "Halifax",
+        "postal": "B3L 4P8"
+    },
+    "items": [
+        {
+            "name": "Lays Classic 70g",
+            "quantity": 1,
+            "total": 249,
+            "modifiers": []
+        }
+    ],
+    "subtotal": "2.49",
+    "tax": "0.35",
+    "delivery_fee": "3.99",
+    "tip": "0.00",
+    "total": "6.83",
+    "payment": {
+        "status": "paid",
+        "last4": "8305",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=HH7ZKT",
+    "uber_delivery": {
+        "status": "failed",
+        "error": "auth hold could not be placed, cannot proceed with delivery",
+        "time": "2026-06-28T19:11:55+00:00"
+    },
+    "placed_at": "2026-06-28T19:11:51+00:00",
+    "updated_at": "2026-06-28T19:55:38+00:00",
+    "estimated_time": "Delivered!"
+}

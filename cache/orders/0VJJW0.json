@@ -1,0 +1,174 @@
+{
+    "number": "0VJJW0",
+    "clover_id": "VS5C29H0VJJW0",
+    "type": "delivery",
+    "status": "delivered",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-03-26T12:48:35+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-03-26T12:48:39+00:00",
+            "note": "Uber Direct rider dispatched"
+        },
+        {
+            "status": "placed",
+            "time": "2026-03-26T12:48:42+00:00",
+            "note": "Uber webhook: Pending"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-03-26T12:57:12+00:00",
+            "note": "Uber webhook: Pickup"
+        },
+        {
+            "status": "out_for_delivery",
+            "time": "2026-03-26T14:37:02+00:00",
+            "note": "Uber webhook: Dropoff"
+        },
+        {
+            "status": "delivered",
+            "time": "2026-03-26T14:49:08+00:00",
+            "note": "Uber webhook: Delivered"
+        }
+    ],
+    "customer": {
+        "name": "Codie Dionne",
+        "phone": "19023996495",
+        "email": "codie.dionne@novascotia.ca",
+        "address": "1672 Granville Street, Dionne, Codie (Public Works)",
+        "city": "Halifax",
+        "postal": "B3J 2N2"
+    },
+    "items": [
+        {
+            "name": "Any 2XL Pizza + XL Garlic Fingers + 2L Pop",
+            "quantity": 1,
+            "total": 5599,
+            "modifiers": [
+                {
+                    "group_id": "V3NWGNNGPXT2G",
+                    "group_name": "Choice of First XL Pizza",
+                    "id": "GX57RCPF9V204",
+                    "name": "Pepperoni Pizza",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "54Q30K7R4T2N2",
+                    "group_name": "Choice of Second XL Pizza",
+                    "id": "CW9TK2FNRY940",
+                    "name": "BBQ Chicken Pizza",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "45KAP15M0HZ4G",
+                    "group_name": "Choose 2L Drink",
+                    "id": "7GDRK9V2ZRCP2",
+                    "name": "Pepsi",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "71S4CAJY6YN58",
+                    "group_name": "Choose XL Garlic Fingers",
+                    "id": "DJ4MCHC5JN30E",
+                    "name": "Original Garlic Fingers",
+                    "price_cents": 0
+                }
+            ]
+        },
+        {
+            "name": "Any 2XL Pizza + XL Garlic Fingers + 2L Pop",
+            "quantity": 1,
+            "total": 5599,
+            "modifiers": [
+                {
+                    "group_id": "V3NWGNNGPXT2G",
+                    "group_name": "Choice of First XL Pizza",
+                    "id": "MBRX5EMVG80G0",
+                    "name": "Works Pizza",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "54Q30K7R4T2N2",
+                    "group_name": "Choice of Second XL Pizza",
+                    "id": "E97K4Z9SW9JRM",
+                    "name": "Veggie Lovers Pizza",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "45KAP15M0HZ4G",
+                    "group_name": "Choose 2L Drink",
+                    "id": "YKX2AD5E28124",
+                    "name": "Diet Pepsi",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "71S4CAJY6YN58",
+                    "group_name": "Choose XL Garlic Fingers",
+                    "id": "DJ4MCHC5JN30E",
+                    "name": "Original Garlic Fingers",
+                    "price_cents": 0
+                }
+            ]
+        },
+        {
+            "name": "Any XL Pizza + XL Garlic Fingers + 2L Pop",
+            "quantity": 1,
+            "total": 3999,
+            "modifiers": [
+                {
+                    "group_id": "SZ1J1F6J4HTRG",
+                    "group_name": "Choice of Garlic Fingers",
+                    "id": "PXWJK2ATTM7DC",
+                    "name": "Original Garlic fingers",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "6S8NBS40WZQ0C",
+                    "group_name": "Choice of XL Pizza",
+                    "id": "A2BM2GA2VQZD6",
+                    "name": "Cheese Lovers Pizza",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "45KAP15M0HZ4G",
+                    "group_name": "Choose 2L Drink",
+                    "id": "7JW4ZW3QSER36",
+                    "name": "7 UP",
+                    "price_cents": 0
+                }
+            ]
+        }
+    ],
+    "subtotal": "151.97",
+    "tax": "21.28",
+    "delivery_fee": "3.99",
+    "tip": "22.80",
+    "total": "200.04",
+    "payment": {
+        "status": "paid",
+        "last4": "1110",
+        "brand": "MC"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=0VJJW0",
+    "uber_delivery": {
+        "id": "del_1y8wLzFmRy2iUfA8mOY3xA",
+        "status": "delivered",
+        "tracking_url": "https:\/\/delivery.uber.com\/ca\/orders\/d72f302f-3166-472d-a251-f03c98e637c4",
+        "pickup_eta": null,
+        "dropoff_eta": null,
+        "fee": 797,
+        "courier": {
+            "name": "Ashokkumar B.",
+            "phone": "+19027068592",
+            "vehicle": "car"
+        },
+        "time": "2026-03-26T12:48:39+00:00"
+    },
+    "placed_at": "2026-03-26T12:48:35+00:00",
+    "updated_at": "2026-03-26T14:49:08+00:00",
+    "estimated_time": "30-45 min"
+}

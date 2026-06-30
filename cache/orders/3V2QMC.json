@@ -1,0 +1,142 @@
+{
+    "number": "3V2QMC",
+    "clover_id": "GF6VKC63V2QMC",
+    "type": "delivery",
+    "status": "delivered",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-06-13T18:45:18+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-06-13T18:45:22+00:00",
+            "note": "Uber Direct rider dispatched"
+        },
+        {
+            "status": "placed",
+            "time": "2026-06-13T18:45:25+00:00",
+            "note": "Uber webhook: Pending"
+        },
+        {
+            "status": "placed",
+            "time": "2026-06-13T19:03:15+00:00",
+            "note": "Uber: Pending"
+        },
+        {
+            "status": "out_for_delivery",
+            "time": "2026-06-13T19:03:19+00:00",
+            "note": "Out for delivery (auto)"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-06-13T19:07:13+00:00",
+            "note": "Uber webhook: Pickup"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-06-13T19:07:54+00:00",
+            "note": "Uber webhook: Pickup"
+        },
+        {
+            "status": "delivered",
+            "time": "2026-06-13T19:22:00+00:00",
+            "note": "Delivered (auto)"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-06-13T19:22:07+00:00",
+            "note": "Uber webhook: Pickup"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-06-13T19:24:49+00:00",
+            "note": "Uber webhook: Pickup"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-06-13T19:25:50+00:00",
+            "note": "Uber webhook: Pickup"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-06-13T19:26:51+00:00",
+            "note": "Uber webhook: Pickup"
+        },
+        {
+            "status": "out_for_delivery",
+            "time": "2026-06-13T19:27:09+00:00",
+            "note": "Uber webhook: Pickup complete"
+        },
+        {
+            "status": "out_for_delivery",
+            "time": "2026-06-13T19:35:19+00:00",
+            "note": "Uber webhook: Dropoff"
+        },
+        {
+            "status": "delivered",
+            "time": "2026-06-13T19:43:01+00:00",
+            "note": "Uber webhook: Delivered"
+        }
+    ],
+    "customer": {
+        "name": "Babo Karlenry Penyel Djegnene",
+        "phone": "14383773161",
+        "email": "djegnene.babo.karlenry.penyel@gmail.com",
+        "address": "2818 Pusser Ln",
+        "city": "Halifax",
+        "postal": "B3K2X3"
+    },
+    "items": [
+        {
+            "name": "Any Medium 1 Topping Pizza",
+            "quantity": 1,
+            "total": 1399,
+            "modifiers": [
+                {
+                    "group_id": "AGZGCCRGYH4S4",
+                    "group_name": "Choice of Pizza Size",
+                    "id": "CW1PZ88WHMP6M",
+                    "name": "Medium",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "MYEGKE335BDAP",
+                    "group_name": "Choose Any 1 Topping For Pizza",
+                    "id": "JJEFHB7PGN8PC",
+                    "name": "Pepperoni",
+                    "price_cents": 0
+                }
+            ]
+        }
+    ],
+    "subtotal": "13.99",
+    "tax": "1.96",
+    "delivery_fee": "7.99",
+    "tip": "2.10",
+    "total": "26.04",
+    "payment": {
+        "status": "paid",
+        "last4": "5784",
+        "brand": "MC"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=3V2QMC",
+    "uber_delivery": {
+        "id": "del_wcuHxyEpTjSyMXgEHpJeoQ",
+        "status": "delivered",
+        "tracking_url": "https:\/\/delivery.uber.com\/ca\/orders\/c1cb87c7-2129-4e34-b231-78041e925ea1",
+        "pickup_eta": null,
+        "dropoff_eta": null,
+        "fee": 1139,
+        "courier": {
+            "name": "FNU M.",
+            "phone": "+19027068592",
+            "vehicle": "car"
+        },
+        "time": "2026-06-13T18:45:22+00:00"
+    },
+    "placed_at": "2026-06-13T18:45:18+00:00",
+    "updated_at": "2026-06-13T19:43:01+00:00",
+    "estimated_time": "Delivered!"
+}

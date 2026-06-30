@@ -1,0 +1,67 @@
+{
+    "number": "M2YWTM",
+    "clover_id": "R4N5W13M2YWTM",
+    "type": "pickup",
+    "status": "picked_up",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-04-09T22:36:04+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-04-09T22:42:10+00:00",
+            "note": "Preparing (auto)"
+        },
+        {
+            "status": "ready_for_pickup",
+            "time": "2026-04-09T22:51:42+00:00",
+            "note": "Ready for pickup (auto)"
+        },
+        {
+            "status": "picked_up",
+            "time": "2026-04-14T01:20:59+00:00",
+            "note": "Picked up (auto)"
+        }
+    ],
+    "customer": {
+        "name": "Moira Clancey",
+        "phone": "19024027790",
+        "email": "Msclancey@eastlink.ca",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Veggie Lovers Pizza",
+            "quantity": 1,
+            "total": 1899,
+            "modifiers": [
+                {
+                    "group_id": "78G33281ZBJ42",
+                    "group_name": "Choice of Size",
+                    "id": "Z45E6M1E1G092",
+                    "name": "XL 16Inch",
+                    "price_cents": 1000
+                }
+            ]
+        }
+    ],
+    "subtotal": "18.99",
+    "tax": "2.66",
+    "delivery_fee": "0.00",
+    "tip": "2.85",
+    "total": "24.50",
+    "payment": {
+        "status": "paid",
+        "last4": "3058",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=M2YWTM",
+    "uber_delivery": null,
+    "placed_at": "2026-04-09T22:36:04+00:00",
+    "updated_at": "2026-04-14T01:20:59+00:00",
+    "estimated_time": "Picked up!"
+}

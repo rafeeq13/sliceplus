@@ -1,0 +1,78 @@
+{
+    "number": "7TBJX2",
+    "clover_id": "XG1MPY47TBJX2",
+    "type": "delivery",
+    "status": "delivered",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-06-26T21:02:24+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-06-26T21:07:41+00:00",
+            "note": "Preparing (auto)"
+        },
+        {
+            "status": "out_for_delivery",
+            "time": "2026-06-26T21:20:25+00:00",
+            "note": "Out for delivery (auto)"
+        },
+        {
+            "status": "delivered",
+            "time": "2026-06-26T21:54:09+00:00",
+            "note": "Delivered (auto)"
+        }
+    ],
+    "customer": {
+        "name": "Darah Greenwood",
+        "phone": "9028309254",
+        "email": "dgaum1@gmail.com",
+        "address": "6029 Inglis st",
+        "city": "Halifax",
+        "postal": "B3H1K9"
+    },
+    "items": [
+        {
+            "name": "2 Medium Pizza (Any kind)",
+            "quantity": 1,
+            "total": 3499,
+            "modifiers": [
+                {
+                    "group_id": "2FVMNEPHJX7EM",
+                    "group_name": "Your Choice of 2x Pizza",
+                    "id": "B6W0G3280GDAE",
+                    "name": "Cheese lovers",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "2FVMNEPHJX7EM",
+                    "group_name": "Your Choice of 2x Pizza",
+                    "id": "8B58YH9VGYX9T",
+                    "name": "Veggie lovers",
+                    "price_cents": 0
+                }
+            ]
+        }
+    ],
+    "subtotal": "34.99",
+    "tax": "4.90",
+    "delivery_fee": "7.99",
+    "tip": "0.00",
+    "total": "47.88",
+    "payment": {
+        "status": "paid",
+        "last4": "6222",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=7TBJX2",
+    "uber_delivery": {
+        "status": "failed",
+        "error": "The specified location is not in a deliverable area at this time because all couriers are currently busy.",
+        "time": "2026-06-26T21:02:25+00:00"
+    },
+    "placed_at": "2026-06-26T21:02:24+00:00",
+    "updated_at": "2026-06-26T21:54:09+00:00",
+    "estimated_time": "Delivered!"
+}

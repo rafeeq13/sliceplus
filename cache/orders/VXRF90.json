@@ -1,0 +1,118 @@
+{
+    "number": "VXRF90",
+    "clover_id": "GT9F1HCVXRF90",
+    "type": "pickup",
+    "status": "ready_for_pickup",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-05-29T22:55:02+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-05-29T23:04:17+00:00",
+            "note": "Preparing (auto)"
+        },
+        {
+            "status": "ready_for_pickup",
+            "time": "2026-05-29T23:11:59+00:00",
+            "note": "Ready for pickup (auto)"
+        }
+    ],
+    "customer": {
+        "name": "Ethan Deruelle",
+        "phone": "9023177030",
+        "email": "Ethanderuelle@hotmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Any 2XL Pizza + XL Garlic Fingers + 2L Pop",
+            "quantity": 1,
+            "total": 5599,
+            "modifiers": [
+                {
+                    "group_id": "V3NWGNNGPXT2G",
+                    "group_name": "Choice of First XL Pizza",
+                    "id": "GX57RCPF9V204",
+                    "name": "Pepperoni Pizza",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "54Q30K7R4T2N2",
+                    "group_name": "Choice of Second XL Pizza",
+                    "id": "SP0KDV6RAD776",
+                    "name": "Canadian Classic Pizza",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "45KAP15M0HZ4G",
+                    "group_name": "Choose 2L Drink",
+                    "id": "YKX2AD5E28124",
+                    "name": "Diet Pepsi",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "71S4CAJY6YN58",
+                    "group_name": "Choose XL Garlic Fingers",
+                    "id": "DJ4MCHC5JN30E",
+                    "name": "Original Garlic Fingers",
+                    "price_cents": 0
+                }
+            ]
+        },
+        {
+            "name": "Veggie Lovers Pizza",
+            "quantity": 1,
+            "total": 1699,
+            "modifiers": [
+                {
+                    "group_id": "78G33281ZBJ42",
+                    "group_name": "Choice of Size",
+                    "id": "HW84Z953TDZD6",
+                    "name": "Medium 12Inch",
+                    "price_cents": 800
+                }
+            ]
+        },
+        {
+            "name": "Any Medium 1 Topping Pizza",
+            "quantity": 1,
+            "total": 1399,
+            "modifiers": [
+                {
+                    "group_id": "AGZGCCRGYH4S4",
+                    "group_name": "Choice of Pizza Size",
+                    "id": "CW1PZ88WHMP6M",
+                    "name": "Medium",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "MYEGKE335BDAP",
+                    "group_name": "Choose Any 1 Topping For Pizza",
+                    "id": "JJEFHB7PGN8PC",
+                    "name": "Pepperoni",
+                    "price_cents": 0
+                }
+            ]
+        }
+    ],
+    "subtotal": "86.97",
+    "tax": "12.18",
+    "delivery_fee": "0.00",
+    "tip": "6.85",
+    "total": "106.00",
+    "payment": {
+        "status": "paid",
+        "last4": "1293",
+        "brand": "MC"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=VXRF90",
+    "uber_delivery": null,
+    "placed_at": "2026-05-29T22:55:02+00:00",
+    "updated_at": "2026-05-29T23:11:59+00:00",
+    "estimated_time": "Ready now!"
+}

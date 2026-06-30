@@ -1,0 +1,68 @@
+{
+    "number": "541FSR",
+    "clover_id": "ZX5Q140541FSR",
+    "type": "delivery",
+    "status": "delivered",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-04-27T21:13:41+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "delivered",
+            "time": "2026-04-27T21:50:23+00:00",
+            "note": "Delivered (auto)"
+        }
+    ],
+    "customer": {
+        "name": "Johnathan Mac Neil",
+        "phone": "9023045916",
+        "email": "j.mac.ns@gmail.com",
+        "address": "6210 Chebucto Rd.",
+        "city": "Halifax",
+        "postal": "B3L1K8"
+    },
+    "items": [
+        {
+            "name": "Any Medium 1 Topping Pizza",
+            "quantity": 1,
+            "total": 1599,
+            "modifiers": [
+                {
+                    "group_id": "AGZGCCRGYH4S4",
+                    "group_name": "Choice of Pizza Size",
+                    "id": "994SY98HRJQXW",
+                    "name": "XL",
+                    "price_cents": 200
+                },
+                {
+                    "group_id": "MYEGKE335BDAP",
+                    "group_name": "Choose Any 1 Topping For Pizza",
+                    "id": "K9G8DBCF7K644",
+                    "name": "Pineapple",
+                    "price_cents": 0
+                }
+            ]
+        }
+    ],
+    "subtotal": "15.99",
+    "tax": "2.24",
+    "delivery_fee": "7.99",
+    "tip": "0.00",
+    "total": "26.22",
+    "payment": {
+        "status": "paid",
+        "last4": "4119",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=541FSR",
+    "uber_delivery": {
+        "status": "failed",
+        "error": "auth hold could not be placed, cannot proceed with delivery",
+        "time": "2026-04-27T21:13:46+00:00"
+    },
+    "placed_at": "2026-04-27T21:13:41+00:00",
+    "updated_at": "2026-04-27T21:50:23+00:00",
+    "estimated_time": "Delivered!"
+}

@@ -1,0 +1,88 @@
+{
+    "number": "Z7SDH0",
+    "clover_id": "E1K3VJ4Z7SDH0",
+    "type": "pickup",
+    "status": "picked_up",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-06-13T21:52:13+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-06-13T22:07:05+00:00",
+            "note": "Preparing (auto)"
+        },
+        {
+            "status": "ready_for_pickup",
+            "time": "2026-06-13T22:07:14+00:00",
+            "note": "Ready for pickup (auto)"
+        },
+        {
+            "status": "picked_up",
+            "time": "2026-06-13T22:30:38+00:00",
+            "note": "Picked up (auto)"
+        }
+    ],
+    "customer": {
+        "name": "MARK VON DUNGERN",
+        "phone": "6137172099",
+        "email": "vondungernm@gmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Build Your Own Pizza",
+            "quantity": 1,
+            "total": 2074,
+            "modifiers": [
+                {
+                    "group_id": "0EER94D3M9FGY",
+                    "group_name": "Build Your Own Pizza Size",
+                    "id": "Y29R434RZTRVW",
+                    "name": "Xl (16 Inch)",
+                    "price_cents": 200
+                },
+                {
+                    "group_id": "1EYHKK1AXK55R",
+                    "group_name": "Choose Base Topping",
+                    "id": "H1AEJERFRXJ26",
+                    "name": "Green Pepper",
+                    "price_cents": 125
+                },
+                {
+                    "group_id": "1EYHKK1AXK55R",
+                    "group_name": "Choose Base Topping",
+                    "id": "KY8R9291KT9E6",
+                    "name": "Mushroom",
+                    "price_cents": 125
+                },
+                {
+                    "group_id": "1EYHKK1AXK55R",
+                    "group_name": "Choose Base Topping",
+                    "id": "RX0PRHR76KXKM",
+                    "name": "Ham",
+                    "price_cents": 125
+                }
+            ]
+        }
+    ],
+    "subtotal": "20.74",
+    "tax": "2.90",
+    "delivery_fee": "0.00",
+    "tip": "0.00",
+    "total": "23.64",
+    "payment": {
+        "status": "paid",
+        "last4": "9393",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=Z7SDH0",
+    "uber_delivery": null,
+    "placed_at": "2026-06-13T21:52:13+00:00",
+    "updated_at": "2026-06-13T22:30:38+00:00",
+    "estimated_time": "Picked up!"
+}

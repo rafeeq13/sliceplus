@@ -1,0 +1,78 @@
+{
+    "number": "SDV6CW",
+    "clover_id": "R5AYR5CSDV6CW",
+    "type": "pickup",
+    "status": "preparing",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-06-29T22:23:22+00:00",
+            "note": "Order placed and paid"
+        },
+        {
+            "status": "preparing",
+            "time": "2026-06-29T22:38:06+00:00",
+            "note": "Preparing (auto)"
+        }
+    ],
+    "customer": {
+        "name": "Noah Miller",
+        "phone": "6475260946",
+        "email": "noah72404@gmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Build Your Own Pizza 16'' Large",
+            "quantity": 1,
+            "total": 2795,
+            "modifiers": [
+                {
+                    "group_id": "J1MDGR7068MXE",
+                    "group_name": "Cheese For 16\" Large Pizza",
+                    "id": "D9R5SXTM1ER2T",
+                    "name": "Mozzarella Cheese",
+                    "price_cents": 349
+                },
+                {
+                    "group_id": "AA419HNVXN2SA",
+                    "group_name": "Regular Topping For 16\" Large Pizza",
+                    "id": "NEY5M87WCE0PE",
+                    "name": "Bacon",
+                    "price_cents": 249
+                },
+                {
+                    "group_id": "5WGCBHG7Z86D0",
+                    "group_name": "Sauces For 16\" Large Pizza",
+                    "id": "MQRQKE33VQNNA",
+                    "name": "Pizza Sauce",
+                    "price_cents": 249
+                },
+                {
+                    "group_id": "B3HDC5EHKQSKW",
+                    "group_name": "Veggies For 16\" Large Pizza",
+                    "id": "VFA5KZCN3JSHA",
+                    "name": "Pineapple",
+                    "price_cents": 249
+                }
+            ]
+        }
+    ],
+    "subtotal": "27.95",
+    "tax": "3.91",
+    "delivery_fee": "0.00",
+    "tip": "4.19",
+    "total": "36.05",
+    "payment": {
+        "status": "paid",
+        "last4": "6439",
+        "brand": "MC"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=SDV6CW",
+    "uber_delivery": null,
+    "placed_at": "2026-06-29T22:23:22+00:00",
+    "updated_at": "2026-06-29T22:38:06+00:00",
+    "estimated_time": "10-15 min"
+}

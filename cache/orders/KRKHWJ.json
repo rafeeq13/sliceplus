@@ -1,0 +1,73 @@
+{
+    "number": "KRKHWJ",
+    "clover_id": "90G16AVKRKHWJ",
+    "type": "pickup",
+    "status": "placed",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-05-27T20:51:16+00:00",
+            "note": "Order placed and paid"
+        }
+    ],
+    "customer": {
+        "name": "Melanie",
+        "phone": "9029890605",
+        "email": "arsenaultmelanie@hotmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Any Medium 1 Topping Pizza",
+            "quantity": 1,
+            "total": 1599,
+            "modifiers": [
+                {
+                    "group_id": "AGZGCCRGYH4S4",
+                    "group_name": "Choice of Pizza Size",
+                    "id": "994SY98HRJQXW",
+                    "name": "XL",
+                    "price_cents": 200
+                },
+                {
+                    "group_id": "MYEGKE335BDAP",
+                    "group_name": "Choose Any 1 Topping For Pizza",
+                    "id": "JJEFHB7PGN8PC",
+                    "name": "Pepperoni",
+                    "price_cents": 0
+                }
+            ]
+        },
+        {
+            "name": "Classic Donair Wrap",
+            "quantity": 1,
+            "total": 899,
+            "modifiers": [
+                {
+                    "group_id": "45FE53J1MDCAW",
+                    "group_name": "Choose Wrap",
+                    "id": "498NVSNWNHJ9Y",
+                    "name": "Regular",
+                    "price_cents": 0
+                }
+            ]
+        }
+    ],
+    "subtotal": "24.98",
+    "tax": "3.50",
+    "delivery_fee": "0.00",
+    "tip": "0.00",
+    "total": "28.48",
+    "payment": {
+        "status": "paid",
+        "last4": "6542",
+        "brand": "MC"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=KRKHWJ",
+    "uber_delivery": null,
+    "placed_at": "2026-05-27T20:51:16+00:00",
+    "updated_at": "2026-05-27T20:51:16+00:00",
+    "estimated_time": "20-30 min"
+}

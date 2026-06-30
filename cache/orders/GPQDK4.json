@@ -1,0 +1,44 @@
+{
+    "number": "GPQDK4",
+    "clover_id": "MKJBVJHGPQDK4",
+    "type": "pickup",
+    "status": "placed",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-04-03T00:02:16+00:00",
+            "note": "Order placed and paid"
+        }
+    ],
+    "customer": {
+        "name": "TswaPwx EOImeemSH",
+        "phone": "06630885",
+        "email": "03M8UUs4VsD@gmail.com",
+        "address": "",
+        "city": "Halifax",
+        "postal": ""
+    },
+    "items": [
+        {
+            "name": "Monster Original (473 mL)",
+            "quantity": 10,
+            "total": 4990,
+            "modifiers": []
+        }
+    ],
+    "subtotal": "49.90",
+    "tax": "6.99",
+    "delivery_fee": "0.00",
+    "tip": "0.00",
+    "total": "56.89",
+    "payment": {
+        "status": "paid",
+        "last4": "9010",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=GPQDK4",
+    "uber_delivery": null,
+    "placed_at": "2026-04-03T00:02:16+00:00",
+    "updated_at": "2026-04-03T00:02:16+00:00",
+    "estimated_time": "20-30 min"
+}

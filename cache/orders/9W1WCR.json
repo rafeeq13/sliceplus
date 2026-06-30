@@ -1,0 +1,59 @@
+{
+    "number": "9W1WCR",
+    "clover_id": "2GBXGSM9W1WCR",
+    "type": "pickup",
+    "status": "placed",
+    "status_history": [
+        {
+            "status": "placed",
+            "time": "2026-06-15T00:34:06+00:00",
+            "note": "Order placed and paid"
+        }
+    ],
+    "customer": {
+        "name": "Syed Zain",
+        "phone": "19022296064",
+        "email": "syedzainbilgrami@gmail.com",
+        "address": "6374 Liverpool St",
+        "city": "Halifax",
+        "postal": "B3L 1Y2"
+    },
+    "items": [
+        {
+            "name": "Any Medium Pizza + Small Garlic Fingers",
+            "quantity": 1,
+            "total": 2499,
+            "modifiers": [
+                {
+                    "group_id": "ENN9RQC5F0TG8",
+                    "group_name": "Choice of Garlic Finger",
+                    "id": "JF6TZXTTR2BNM",
+                    "name": "Original Garlic Fingers",
+                    "price_cents": 0
+                },
+                {
+                    "group_id": "EET9SEVQEQ4HA",
+                    "group_name": "Choice of Medium Pizza",
+                    "id": "3TW10ZWD57TT6",
+                    "name": "Works Pizza",
+                    "price_cents": 0
+                }
+            ]
+        }
+    ],
+    "subtotal": "24.99",
+    "tax": "3.50",
+    "delivery_fee": "0.00",
+    "tip": "3.75",
+    "total": "32.24",
+    "payment": {
+        "status": "paid",
+        "last4": "4016",
+        "brand": "VISA"
+    },
+    "tracking_url": "https:\/\/sliceplus.ca\/track.html?order=9W1WCR",
+    "uber_delivery": null,
+    "placed_at": "2026-06-15T00:34:06+00:00",
+    "updated_at": "2026-06-15T00:34:06+00:00",
+    "estimated_time": "20-30 min"
+}
