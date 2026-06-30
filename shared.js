@@ -166,8 +166,8 @@ function renderC(){
         h+='<div class="sp-ci"><div class="sp-ci-info"><div class="sp-ci-name">'+esc(it.name)+'</div>';if(mn)h+='<div class="sp-ci-mods">'+esc(mn)+'</div>';
         h+='<div class="sp-ci-bot"><span class="sp-ci-price">$'+(t/100).toFixed(2)+'</span><div class="sp-ci-qty"><button onclick="window._spU('+i+',-1)">\u2212</button><em>'+(it.quantity||1)+'</em><button onclick="window._spU('+i+',1)">+</button></div></div>';
         h+='<button class="sp-ci-rm" onclick="window._spR('+i+')">Remove</button></div></div>'});
-    body.innerHTML=h;var tax=Math.round(sub*.15);
-    ft.innerHTML='<div class="sp-cl"><span>Subtotal</span><span>$'+(sub/100).toFixed(2)+'</span></div><div class="sp-cl"><span>HST (15%)</span><span>$'+(tax/100).toFixed(2)+'</span></div><div class="sp-cl tot"><span>Total</span><span>$'+((sub+tax)/100).toFixed(2)+'</span></div><a href="'+HOME+'?flow=checkout" class="sp-go-btn">View Order & Checkout</a>'}
+    body.innerHTML=h;var tax=Math.round(sub*.14);
+    ft.innerHTML='<div class="sp-cl"><span>Subtotal</span><span>$'+(sub/100).toFixed(2)+'</span></div><div class="sp-cl"><span>HST (14%)</span><span>$'+(tax/100).toFixed(2)+'</span></div><div class="sp-cl tot"><span>Total</span><span>$'+((sub+tax)/100).toFixed(2)+'</span></div><a href="'+HOME+'?flow=checkout" class="sp-go-btn">View Order & Checkout</a>'}
 window._spU=function(i,d){var c=getC();if(c[i]){c[i].quantity=Math.max(1,Math.min(20,(c[i].quantity||1)+d));saveC(c)}};
 window._spR=function(i){var c=getC();c.splice(i,1);saveC(c)};
 

@@ -1162,7 +1162,7 @@ let currentItem = null;
 let modalQuantity = 1;
 let selectedModifiers = {};
 
-const TAX_RATE = 0.15;
+const TAX_RATE = 0.14;
 const DELIVERY_FEE = 2;
 
 // No emojis — clean professional design
@@ -1538,7 +1538,7 @@ function renderCart() {
     
     footerEl.innerHTML = `
         <div class="cart-line"><span>Subtotal</span><span>$${(subtotal / 100).toFixed(2)}</span></div>
-        <div class="cart-line"><span>HST (15%)</span><span>$${(tax / 100).toFixed(2)}</span></div>
+        <div class="cart-line"><span>HST (14%)</span><span>$${(tax / 100).toFixed(2)}</span></div>
         <div class="cart-line"><span>Delivery Fee</span><span>$${DELIVERY_FEE.toFixed(2)}</span></div>
         <div class="cart-line total"><span>Total</span><span>$${(total / 100).toFixed(2)}</span></div>
         <button class="checkout-btn" onclick="proceedCheckout()">Proceed to Checkout</button>
@@ -1750,7 +1750,7 @@ function renderStep2(container, stepsHtml) {
         subtotal += itemTotal * item.quantity;
     });
     const tax = Math.round(subtotal * TAX_RATE);
-    const delivFee = isDelivery ? 399 : 0;
+    const delivFee = isDelivery ? 200 : 0;
     const total = subtotal + tax + delivFee;
     
     let itemsHtml = '';
@@ -1787,7 +1787,7 @@ function renderStep2(container, stepsHtml) {
             <div class="summary-item" style="margin-top:8px;padding-top:8px;border-top:1px solid var(--gray-800)">
                 <span style="color:var(--gray-500)">Subtotal</span><span>$${(subtotal/100).toFixed(2)}</span>
             </div>
-            <div class="summary-item"><span style="color:var(--gray-500)">HST (15%)</span><span>$${(tax/100).toFixed(2)}</span></div>
+            <div class="summary-item"><span style="color:var(--gray-500)">HST (14%)</span><span>$${(tax/100).toFixed(2)}</span></div>
             ${isDelivery ? `<div class="summary-item"><span style="color:var(--gray-500)">Delivery Fee</span><span>$${(delivFee/100).toFixed(2)}</span></div>` : ''}
             <div class="summary-item total"><span>Total</span><span>$${(total/100).toFixed(2)}</span></div>
         </div>
@@ -1996,7 +1996,7 @@ function renderConfirmation(container) {
                 <div class="conf-row"><span>Phone</span><span>${escHtml(order.customer?.phone || '')}</span></div>
                 <div class="conf-row"><span>Email</span><span>${escHtml(order.customer?.email || '')}</span></div>
                 <div class="conf-row"><span>Subtotal</span><span>$${order.subtotal}</span></div>
-                <div class="conf-row"><span>HST (15%)</span><span>$${order.tax}</span></div>
+                <div class="conf-row"><span>HST (14%)</span><span>$${order.tax}</span></div>
                 ${order.delivery_fee !== '0.00' ? `<div class="conf-row"><span>Delivery Fee</span><span>$${order.delivery_fee}</span></div>` : ''}
                 <div class="conf-row" style="font-weight:700;border:none"><span>Total Paid</span><span style="color:var(--green)">$${order.total}</span></div>
                 ${order.payment?.brand ? `<div class="conf-row"><span>Card</span><span>${order.payment.brand} ****${order.payment.last4}</span></div>` : ''}

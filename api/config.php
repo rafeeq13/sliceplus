@@ -25,8 +25,9 @@ if (LIVE_MODE) {
 define('CLOVER_APP_ID', 'K84NGKCRGJN5W');
 define('CLOVER_APP_SECRET', 'be0cafd1-d6ae-db52-df5a-3375f2286552');
 // STORE
+
 define('TAX_RATE', 0.14);
-define('DELIVERY_FEE', 399);
+define('DELIVERY_FEE', 200);
 define('CURRENCY', 'cad');
 define('SYNC_KEY', 'sliceplus2025sync');
 // CACHE

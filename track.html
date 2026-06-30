@@ -308,7 +308,7 @@ function renderOrder(o){
         // Payment
         '<div class="t-card"><div class="t-card-hdr"><svg viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg> Payment</div><div class="t-card-body">'+
         '<div class="t-row"><span>Subtotal</span><span>$'+esc(o.subtotal||'0.00')+'</span></div>'+
-        '<div class="t-row"><span>HST (15%)</span><span>$'+esc(o.tax||'0.00')+'</span></div>'+
+        '<div class="t-row"><span>HST (14%)</span><span>$'+esc(o.tax||'0.00')+'</span></div>'+
         (parseFloat(o.delivery_fee||0)>0?'<div class="t-row"><span>Delivery Fee</span><span>$'+esc(o.delivery_fee)+'</span></div>':'')+
         '<div class="t-row t-total"><span>Total</span><span>$'+esc(o.total||'0.00')+'</span></div>'+
         '</div></div>'+
